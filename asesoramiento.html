@@ -1,4 +1,5 @@
 
+
 <!doctype html>
 <html lang="es">
 <head>
@@ -6,11 +7,81 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
 
   <meta name="description"
-        content="Servicios profesionales de Fernando Ariel Manzano. Análisis demográfico, económico y territorial, indicadores y herramientas para la toma de decisiones.">
+        content="Aplicación del conocimiento demográfico, económico y territorial para identificar oportunidades, anticipar cambios y reducir riesgos en la toma de decisiones.">
 
   <title>Servicios profesionales | Dr. Fernando Ariel Manzano</title>
 
   <link rel="stylesheet" href="estilos.css">
+
+  <style>
+    .casos-aplicacion {
+      margin-top: 40px;
+    }
+
+    .caso {
+      margin: 25px 0 35px;
+      padding: 28px;
+      border: 1px solid #dce4ed;
+      border-left: 4px solid #192b43;
+      border-radius: 6px;
+      background: #f8fafc;
+    }
+
+    .caso h3 {
+      margin-top: 0;
+      margin-bottom: 15px;
+      font-size: 24px;
+      color: #192b43;
+    }
+
+    .caso h4 {
+      margin-top: 22px;
+      margin-bottom: 6px;
+      font-size: 17px;
+      color: #192b43;
+    }
+
+    .caso p {
+      margin-top: 6px;
+      margin-bottom: 16px;
+      line-height: 1.7;
+    }
+
+    .destinatarios {
+      color: #526478;
+      font-size: 15px;
+    }
+
+    .caso ul {
+      padding-left: 22px;
+      line-height: 1.8;
+    }
+
+    .boton-visor {
+      display: inline-block;
+      padding: 13px 20px;
+      margin-top: 12px;
+      background: #192b43;
+      color: #ffffff !important;
+      text-decoration: none;
+      font-weight: bold;
+      border-radius: 5px;
+    }
+
+    .boton-visor:hover {
+      background: #304963;
+    }
+
+    @media (max-width: 600px) {
+      .caso {
+        padding: 18px;
+      }
+
+      .caso h3 {
+        font-size: 21px;
+      }
+    }
+  </style>
 </head>
 
 <body>
@@ -31,23 +102,90 @@
 
     <a class="back" href="index.html">← Volver al inicio</a>
 
-  
-
     <h1>Servicios profesionales</h1>
 
     <p>
-      Servicios de análisis demográfico, económico y territorial,
-      orientados a empresas, organizaciones e instituciones
-      públicas y privadas.
+      Aplicación del conocimiento demográfico, económico y territorial
+      para identificar oportunidades, anticipar cambios y reducir
+      riesgos en la toma de decisiones.
     </p>
 
     <p>
-      Desarrollo de indicadores, análisis de datos y herramientas
-      de visualización para identificar oportunidades,
-      comprender mercados y apoyar la toma de decisiones.
+      La combinación de experiencia científica, análisis de datos
+      y herramientas tecnológicas permite abordar las necesidades
+      particulares de cada empresa, organización o institución.
     </p>
 
-    <p><em>Sección en preparación.</em></p>
+    <section class="casos-aplicacion">
+
+      <h2>Casos de aplicación</h2>
+
+      <p>
+        Ejemplos concretos de cómo el conocimiento científico
+        puede contribuir a resolver problemas reales y mejorar
+        la toma de decisiones.
+      </p>
+
+      <!-- INICIO CASO 1 -->
+
+      <article class="caso">
+
+        <h3>01. Planificación de la oferta educativa</h3>
+
+        <p class="destinatarios">
+          Instituciones educativas, inversores y organismos públicos.
+        </p>
+
+        <h4>¿Qué problema se busca resolver?</h4>
+
+        <p>
+          ¿Dónde conviene abrir un nuevo establecimiento educativo?
+          ¿En qué zonas habrá más o menos alumnos en los próximos años?
+          ¿Dónde existen oportunidades de crecimiento?
+        </p>
+
+        <h4>¿Qué aporta la demografía?</h4>
+
+        <p>
+          La caída de la natalidad no afecta por igual a todos
+          los barrios. Mientras algunas zonas pierden población
+          en edad escolar, otras pueden mantenerla o incluso
+          aumentarla. Anticipar estos cambios permite evitar
+          inversiones en lugares donde la demanda podría disminuir.
+        </p>
+
+        <h4>Solución desarrollada</h4>
+
+        <p>
+          Visor interactivo que permite comparar la cantidad
+          estimada de alumnos y las necesidades de establecimientos
+          educativos públicos y privados en las 15 comunas de CABA
+          para 2025, 2030 y 2040.
+        </p>
+
+        <h4>¿Qué decisiones facilita?</h4>
+
+        <ul>
+          <li>Identificar zonas con mayor potencial de crecimiento.</li>
+          <li>Evaluar dónde abrir nuevos establecimientos.</li>
+          <li>Anticipar posibles pérdidas de matrícula.</li>
+          <li>Planificar inversiones con menor incertidumbre.</li>
+        </ul>
+
+        <a class="boton-visor"
+           href="https://drfernandomanzano.github.io/visor-demanda-educativa-caba/"
+           target="_blank"
+           rel="noopener noreferrer">
+          Explorar mapa interactivo ↗
+        </a>
+
+      </article>
+
+      <!-- FIN CASO 1 -->
+
+      <!-- AQUÍ SE INCORPORARÁN LOS PRÓXIMOS CASOS -->
+
+    </section>
 
   </section>
 </main>
