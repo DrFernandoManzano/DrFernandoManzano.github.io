@@ -1,97 +1,474 @@
 
-<!DOCTYPE html>
+<!doctype html>
 <html lang="es">
+
 <head>
-<meta charset="UTF-8">
+
+<meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Formación, trayectoria y publicaciones científicas de Fernando Ariel Manzano">
-<title>Investigación científica | Dr. Fernando Ariel Manzano</title>
-<link rel="stylesheet" href="estilos.css">
+
+<meta name="description" content="Formación, experiencia y publicaciones científicas del Dr. Fernando Ariel Manzano">
+
+<title>Trayectoria científica | Visión Demográfica</title>
 
 <style>
-#cargos .universidades-grid {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  column-gap: 28px;
-  row-gap: 10px;
-  margin: 18px 0 22px;
+
+* {
+  box-sizing: border-box;
 }
-#cargos .universidades-columna {
-  padding-left: 18px;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
   margin: 0;
-}
-#cargos .universidades-columna li {
-  margin-bottom: 10px;
-  line-height: 1.5;
-}
-#cargos .parrafo-separado {
-  margin-top: 16px;
-}
-#cargos > .estudio:last-child {
-  border-bottom: none;
-}
-#producciones .publicaciones-lista {
-  padding-left: 1.5rem;
-  margin: 1rem 0 2.5rem;
-}
-#producciones .publicaciones-lista li {
-  margin-bottom: .85rem;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #112c43;
+  background: #ffffff;
   line-height: 1.65;
-  padding-left: .2rem;
 }
-#producciones .publicaciones-lista a {
-  color: #175b9a;
+
+a {
+  color: #17658a;
   text-decoration: none;
 }
-#producciones .publicaciones-lista a:hover,
-#producciones .publicaciones-lista a:focus-visible {
+
+a:hover {
   text-decoration: underline;
 }
-#producciones h3 {
-  margin-top: 2rem;
+
+.contenedor {
+  width: 92%;
+  max-width: 1200px;
+  margin: auto;
 }
-@media (max-width: 650px) {
-  #cargos .universidades-grid {
-    grid-template-columns: 1fr;
-    row-gap: 8px;
+
+/* ENCABEZADO */
+
+header {
+  border-bottom: 1px solid #e1e6eb;
+  background: white;
+}
+
+.marca {
+  padding: 12px 0;
+}
+
+.logo {
+  display: block;
+  width: 320px;
+  max-width: 100%;
+  height: auto;
+  cursor: default;
+}
+
+.principal {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 25px;
+  border-top: 1px solid #dce3e8;
+  padding: 17px 0;
+  line-height: normal;
+}
+
+.principal a {
+  font-size: 14px;
+  color: #344b5d;
+  font-weight: 500;
+}
+
+.principal a[aria-current] {
+  color: #17658a;
+  font-weight: bold;
+}
+
+/* PRESENTACION PROFESIONAL */
+
+.hero {
+  background: #112c43;
+  color: white;
+  padding: 38px 0;
+}
+
+.perfil {
+  display: grid;
+  grid-template-columns: 150px minmax(0, 1fr);
+  gap: 32px;
+  align-items: center;
+}
+
+.foto {
+  width: 150px;
+  height: auto;
+  border-radius: 10px;
+}
+
+.hero h1 {
+  font-size: clamp(30px, 3.5vw, 44px);
+  line-height: 1.2;
+  margin: 0 0 24px;
+}
+
+.hero h2 {
+  font-size: 24px;
+  margin: 0;
+  color: #83c9e7;
+}
+
+.hero p {
+  margin: 6px 0;
+}
+
+/* INDICADORES */
+
+.indicadores {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+  border-top: 1px solid #48657b;
+  padding-top: 15px;
+  margin-top: 20px;
+}
+
+.cifra {
+  display: block;
+  font-size: 32px;
+  font-weight: bold;
+  color: #83c9e7;
+}
+
+.indicadores span:last-child {
+  font-size: 13px;
+}
+
+.acciones {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 18px;
+}
+
+.acciones a {
+  color: #ffffff;
+  border: 1px solid #8ba4b7;
+  border-radius: 6px;
+  padding: 9px 15px;
+  font-size: 14px;
+}
+
+.acciones a:hover {
+  background: #23465e;
+  text-decoration: none;
+}
+
+/* CONTENIDO */
+
+.contenido {
+  max-width: 1000px;
+  padding: 24px 0 48px;
+}
+
+.menu-secciones {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  border-bottom: 1px solid #dce3e8;
+  padding: 15px 0;
+}
+
+.menu-secciones a {
+  font-weight: bold;
+}
+
+.contenido section {
+  padding: 26px 0;
+  border-bottom: 1px solid #dce3e8;
+  scroll-margin-top: 20px;
+}
+
+.contenido h2 {
+  font-size: 27px;
+  margin: 0 0 12px;
+}
+
+.contenido h3 {
+  font-size: 19px;
+  margin: 0 0 8px;
+}
+
+.estudio {
+  padding: 16px 0;
+  border-bottom: 1px solid #e1e6eb;
+}
+
+.estudio p {
+  margin: 5px 0;
+}
+
+.evolucion {
+  margin-top: 24px;
+}
+
+.universidades-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.universidades-columna {
+  margin: 0;
+  padding-left: 20px;
+}
+
+.universidades-columna li {
+  margin-bottom: 8px;
+}
+
+.enlace-cv {
+  margin-top: 20px;
+}
+
+/* PUBLICACIONES DESPLEGABLES */
+
+.publicaciones-lista {
+  padding-left: 25px;
+  margin: 12px 0;
+}
+
+.publicaciones-lista li {
+  margin-bottom: 12px;
+  overflow-wrap: anywhere;
+}
+
+details {
+  border: 1px solid #dce3e8;
+  border-radius: 8px;
+  margin: 12px 0;
+  padding: 15px 18px;
+  background: #f8fafc;
+}
+
+summary {
+  cursor: pointer;
+  font-weight: bold;
+  color: #112c43;
+}
+
+summary:hover {
+  color: #17658a;
+}
+
+/* PIE DE PAGINA */
+
+footer {
+  text-align: center;
+  color: #617383;
+  font-size: 12px;
+  padding: 24px;
+  border-top: 1px solid #dce3e8;
+}
+
+a:focus-visible,
+summary:focus-visible {
+  outline: 2px solid #48a7ce;
+  outline-offset: 4px;
+}
+
+/* ADAPTACION A CELULARES */
+
+@media (max-width: 700px) {
+
+  .contenedor {
+    width: 90%;
   }
+
+  .logo {
+    width: 260px;
+  }
+
+  .principal {
+    gap: 12px 18px;
+    padding: 14px 0;
+  }
+
+  .principal a {
+    font-size: 12px;
+  }
+
+  .perfil {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .foto {
+    width: 110px;
+  }
+
+  .hero {
+    padding: 30px 0;
+  }
+
+  .hero h2 {
+    font-size: 21px;
+  }
+
+  .universidades-grid {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+
+  .indicadores {
+    gap: 10px;
+  }
+
+  .cifra {
+    font-size: 28px;
+  }
+
+  .indicadores span:last-child {
+    font-size: 11px;
+  }
+
+  .contenido h2 {
+    font-size: 23px;
+  }
+
 }
+
 </style>
+
 </head>
 
 <body>
 
 <header>
-  <a class="brand" href="index.html">FERNANDO ARIEL MANZANO</a>
-  <nav aria-label="Navegación principal">
-    <a href="index.html">Inicio</a>
-    <a href="investigacion.html">Investigación científica</a>
-    <a href="asesoramiento.html">Servicios profesionales</a>
-    <a href="divulgacion.html">Medios y divulgación</a>
-  </nav>
+
+  <div class="contenedor">
+
+    <div class="marca">
+      <img
+        class="logo"
+        src="logo-vision-demografica.webp"
+        alt="Visión Demográfica. Ciencia y conocimiento aplicado">
+    </div>
+
+    <nav class="principal" aria-label="Navegación principal">
+
+      <a href="index.html#como-trabajamos">
+        Cómo trabajamos
+      </a>
+
+      <a href="asesoramiento.html">
+        Casos de aplicación
+      </a>
+
+      <a href="index.html#metodologia">
+        Datos y metodología
+      </a>
+
+      <a href="investigacion.html" aria-current="page">
+        Trayectoria científica
+      </a>
+
+      <a href="divulgacion.html">
+        En los medios
+      </a>
+
+    </nav>
+
+  </div>
+
 </header>
 
-
 <main>
-<section class="page">
-<a class="back" href="index.html">← Volver al inicio</a>
-<h1>Investigación científica</h1>
 
-<p class="presentacion">
-  Formación interdisciplinaria, trayectoria académica
-  y aportes a la producción de conocimiento.
-</p>
+<!-- PRESENTACION PROFESIONAL -->
 
-<p class="titulo-navegacion">Explorar investigación</p>
-<nav class="menu-secciones" aria-label="Secciones de investigación">
+<section class="hero">
+
+  <div class="contenedor">
+
+    <h1>Trayectoria científica</h1>
+
+    <div class="perfil">
+
+      <img
+        class="foto"
+        src="foto-perfil.jpg"
+        alt="Dr. Fernando Ariel Manzano">
+
+      <div>
+
+        <h2>Dr. Fernando Ariel Manzano</h2>
+
+        <p>
+          Doctor en Demografía · Economista · Sociólogo
+        </p>
+
+        <p>Investigador del CONICET</p>
+
+        <div class="acciones">
+
+          <a href="cv-academico.pdf"
+             target="_blank"
+             rel="noopener noreferrer">
+            Currículum académico
+          </a>
+
+          <a href="https://bicyt.conicet.gov.ar/fichas/p/fernando-manzano"
+             target="_blank"
+             rel="noopener noreferrer">
+            Perfil oficial CONICET
+          </a>
+
+        </div>
+
+      </div>
+
+    </div>
+
+    <div class="indicadores">
+
+      <div>
+        <span class="cifra">+15</span>
+        <span>Años de experiencia en investigación</span>
+      </div>
+
+      <div>
+        <span class="cifra">3</span>
+        <span>Disciplinas integradas</span>
+      </div>
+
+      <div>
+        <span class="cifra">+60</span>
+        <span>Artículos científicos</span>
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<div class="contenedor contenido">
+
+<a href="index.html">← Volver al inicio</a>
+
+<nav class="menu-secciones" aria-label="Apartados de trayectoria">
+
   <a href="#formacion">Formación</a>
-  <a href="#cargos">Cargos</a>
-  <a href="#producciones">Producciones</a>
+  <a href="#cargos">Experiencia</a>
+  <a href="#producciones">Publicaciones</a>
+
 </nav>
 
-<!-- FORMACIÓN -->
-<section class="formacion" id="formacion">
-<h2>Formación</h2>
+<!-- FORMACION -->
+
+<section id="formacion">
+
+<h2>Formación interdisciplinaria</h2>
+
 <p>
   Mi formación integra tres disciplinas que permiten
   estudiar los cambios de la población y sus
@@ -102,21 +479,26 @@
   <h3>Posdoctorado</h3>
   <p>IGEHCS · CONICET–UNICEN · 2017</p>
 </div>
+
 <div class="estudio">
   <h3>Doctor en Demografía</h3>
   <p>Universidad Nacional de Córdoba · 2015</p>
 </div>
+
 <div class="estudio">
   <h3>Licenciado en Economía</h3>
   <p>Universidad de Buenos Aires · 2007</p>
 </div>
+
 <div class="estudio">
   <h3>Licenciado en Sociología</h3>
   <p>Universidad de Buenos Aires · 2013</p>
 </div>
 
 <div class="evolucion">
+
   <h3>De la formación a nuevas líneas de investigación</h3>
+
   <p>
     Mi trayectoria científica comenzó con el estudio
     de la dinámica demográfica, las migraciones, el
@@ -126,6 +508,7 @@
     hacia el análisis de las transformaciones
     económicas y territoriales de la población.
   </p>
+
   <p>
     En los últimos años, mis investigaciones
     incorporaron nuevas problemáticas, especialmente
@@ -133,6 +516,7 @@
     y los cambios en la composición de los hogares
     y sus patrones de consumo.
   </p>
+
   <p>
     Esta evolución también impulsó el desarrollo
     de herramientas cuantitativas y de análisis
@@ -141,18 +525,27 @@
     para la planificación y la toma de decisiones
     públicas y privadas.
   </p>
+
 </div>
 
 <div class="enlace-cv">
-  <a href="cv-academico.pdf" target="_blank" rel="noopener noreferrer">
+
+  <a href="cv-academico.pdf"
+     target="_blank"
+     rel="noopener noreferrer">
     Consultar currículum académico completo (PDF) ↗
   </a>
+
 </div>
+
 </section>
 
-<!-- CARGOS -->
-<section class="seccion-investigacion" id="cargos">
-<h2>Cargos</h2>
+<!-- EXPERIENCIA -->
+
+<section id="cargos">
+
+<h2>Experiencia científica y profesional</h2>
+
 <p>
   Mi trayectoria combina investigación científica,
   docencia universitaria, dirección de proyectos
@@ -162,29 +555,47 @@
 </p>
 
 <div class="estudio">
+
   <h3>Docencia universitaria</h3>
+
   <p>
     Experiencia docente en carreras de grado,
     posgrado y programas de capacitación
     especializada en distintas universidades nacionales:
   </p>
+
   <div class="universidades-grid">
+
     <ul class="universidades-columna">
+
       <li>Universidad de Buenos Aires (UBA).</li>
+
       <li>Universidad Nacional de La Plata (UNLP).</li>
+
       <li>Universidad Nacional de San Luis (UNSL).</li>
+
       <li>Universidad Nacional de Mar del Plata (UNMdP).</li>
+
     </ul>
+
     <ul class="universidades-columna">
+
       <li>Universidad Tecnológica Nacional (UTN).</li>
+
       <li>Universidad Nacional de Rosario (UNR).</li>
+
       <li>Universidad Nacional del Centro de la Provincia de Buenos Aires (UNICEN).</li>
+
     </ul>
+
   </div>
+
 </div>
 
 <div class="estudio">
+
   <h3>Dirección de proyectos y formación de investigadores</h3>
+
   <p>
     Experiencia en dirección y participación
     en proyectos de investigación sobre
@@ -192,39 +603,67 @@
     territoriales, incorporando herramientas
     estadísticas y de inteligencia artificial.
   </p>
-  <p class="parrafo-separado">
+
+  <p>
     Dirección y acompañamiento de investigadores
     en formación, incluyendo tesis de maestría,
     doctorado y becas posdoctorales.
   </p>
+
 </div>
 
 <div class="estudio">
+
   <h3>Evaluación y asesoramiento científico</h3>
+
   <p>
     Experiencia en evaluación académica y
     científica para organismos de investigación,
     universidades y publicaciones especializadas.
   </p>
+
   <ul>
+
     <li>Evaluación de investigadores y becarios.</li>
+
     <li>Evaluación de proyectos y programas de investigación.</li>
+
     <li>Evaluación de artículos para revistas científicas.</li>
+
     <li>Participación en jurados de tesis y evaluaciones institucionales.</li>
+
   </ul>
+
   <p>
     Estas actividades reflejan una trayectoria
     orientada al rigor metodológico, la
     investigación aplicada y la generación
     de conocimiento útil para la toma de decisiones.
   </p>
+
 </div>
+
 </section>
 
-<!-- PRODUCCIONES -->
-<section class="seccion-investigacion" id="producciones">
-<h2>Producciones</h2>
-<h3>Artículos en revistas científicas</h3>
+<!-- PRODUCCION CIENTIFICA -->
+
+<section id="producciones">
+
+<h2>Producción científica</h2>
+
+<p>
+  Publicaciones académicas y contribuciones a la
+  investigación demográfica, económica, social y territorial.
+  Seleccione cada categoría para consultar los trabajos
+  y acceder a sus publicaciones originales cuando
+  se encuentre disponible el enlace.
+</p>
+
+<!-- ARTICULOS CIENTIFICOS -->
+
+<details>
+
+<summary>Artículos en revistas científicas (58)</summary>
 
 <ol class="publicaciones-lista">
 
@@ -346,7 +785,14 @@
 
 </ol>
 
-<h3>Libros publicados</h3>
+</details>
+
+<!-- LIBROS -->
+
+<details>
+
+<summary>Libros publicados (5)</summary>
+
 <ol class="publicaciones-lista">
 
 <li><strong><a href="https://doi.org/10.65392/ebook-la-raiz-estructural-del-malestar" target="_blank" rel="noopener noreferrer">La raíz estructural del malestar. Cómo la demografía, la economía y la desigualdad moldean la educación y la salud mental a lo largo del ciclo de vida</a></strong> — <em>Asociación Educar para el Desarrollo Humano</em> (2026).</li>
@@ -360,10 +806,14 @@
 <li><strong><a href="https://books.google.com/books?id=RBAFswEACAAJ" target="_blank" rel="noopener noreferrer">Efecto migratorio en las desigualdades regionales. Argentina 1950–2010</a></strong> — <em>Editorial Académica Española</em> (2015).</li>
 
 </ol>
-  
 
-<!-- CAPÍTULOS DE LIBROS -->
-<h3>Capítulos de libros</h3>
+</details>
+
+<!-- CAPITULOS DE LIBROS -->
+
+<details>
+
+<summary>Capítulos de libros (13)</summary>
 
 <ol class="publicaciones-lista">
 
@@ -395,8 +845,13 @@
 
 </ol>
 
-<!-- TRABAJOS PUBLICADOS EN CONGRESOS CIENTÍFICOS -->
-<h3>Trabajos publicados en congresos científicos</h3>
+</details>
+
+<!-- CONGRESOS CIENTIFICOS -->
+
+<details>
+
+<summary>Trabajos publicados en congresos científicos (9)</summary>
 
 <ol class="publicaciones-lista">
 
@@ -420,16 +875,35 @@
 
 </ol>
 
+</details>
 
+<div class="enlace-cv">
+
+  <a href="cv-academico.pdf"
+     target="_blank"
+     rel="noopener noreferrer">
+    Consultar currículum académico completo (PDF) ↗
+  </a>
+
+</div>
 
 </section>
 
-</section>
+</div>
+
 </main>
 
 <footer>
-  © 2026 Fernando Ariel Manzano · Sitio profesional personal
+
+  <strong>Visión Demográfica</strong>
+  · Ciencia y conocimiento aplicado
+
+  <br>
+
+  © 2026 Fernando Ariel Manzano
+
 </footer>
 
 </body>
+
 </html>
