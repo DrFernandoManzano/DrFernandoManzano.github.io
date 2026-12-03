@@ -1,52 +1,340 @@
 
 <!doctype html>
 <html lang="es">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Publicaciones, entrevistas y participación en medios de Fernando Ariel Manzano sobre demografía, economía, sociedad e inteligencia artificial.">
-  <title>Medios y divulgación | Dr. Fernando Ariel Manzano</title>
-  <link rel="stylesheet" href="estilos.css">
 
-  <style>
-    .medios-lista {
-      padding-left: 24px;
-      line-height: 1.7;
-    }
-    .medios-lista li {
-      margin-bottom: 14px;
-    }
-    .medios-lista a {
-      color: inherit;
-      text-decoration: none;
-    }
-    .medios-lista a:hover,
-    .medios-lista a:focus-visible {
-      text-decoration: underline;
-    }
-    .medios-lista em {
-      font-weight: normal;
-    }
-  </style>
+<head>
+
+<meta charset="utf-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<meta name="description" content="Publicaciones, entrevistas y participación en medios del Dr. Fernando Ariel Manzano sobre demografía, economía, sociedad e inteligencia artificial.">
+
+<title>En los medios | Visión Demográfica</title>
+
+<style>
+
+/* =========================
+   CONFIGURACION GENERAL
+   ========================= */
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #112c43;
+  background: #ffffff;
+  line-height: 1.65;
+}
+
+a {
+  color: #17658a;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+.contenedor {
+  width: 92%;
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* =========================
+   ENCABEZADO Y LOGO
+   ========================= */
+
+header {
+  border-bottom: 1px solid #e1e6eb;
+  background: #ffffff;
+}
+
+.marca {
+  padding: 12px 0;
+}
+
+.logo {
+  display: block;
+  width: 320px;
+  max-width: 100%;
+  height: auto;
+  cursor: default;
+}
+
+/* =========================
+   MENU PRINCIPAL
+   ========================= */
+
+.principal {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 25px;
+  border-top: 1px solid #dce3e8;
+  padding: 17px 0;
+  line-height: normal;
+}
+
+.principal a {
+  font-size: 14px;
+  color: #344b5d;
+  font-weight: 500;
+}
+
+.principal a:hover {
+  color: #2688b2;
+}
+
+.principal a[aria-current] {
+  color: #17658a;
+  font-weight: bold;
+}
+
+/* =========================
+   PRESENTACION
+   ========================= */
+
+.hero {
+  background: #112c43;
+  color: #ffffff;
+  padding: 38px 0;
+}
+
+.hero h1 {
+  font-size: clamp(30px, 3.5vw, 44px);
+  line-height: 1.2;
+  margin: 0 0 20px;
+}
+
+.hero p {
+  font-size: 18px;
+  line-height: 1.7;
+  color: #edf4f9;
+  max-width: 850px;
+  margin: 0;
+}
+
+/* =========================
+   CONTENIDO PRINCIPAL
+   ========================= */
+
+.contenido {
+  max-width: 1000px;
+  padding: 24px 0 48px;
+}
+
+.volver {
+  display: inline-block;
+  font-size: 15px;
+  margin-bottom: 22px;
+}
+
+.contenido h2 {
+  font-size: 27px;
+  line-height: 1.3;
+  margin: 0 0 22px;
+}
+
+/* =========================
+   PUBLICACIONES EN MEDIOS
+   ========================= */
+
+.medios-lista {
+  padding-left: 25px;
+  margin: 0;
+  line-height: 1.7;
+}
+
+.medios-lista li {
+  padding: 14px 5px 14px 4px;
+  border-bottom: 1px solid #e1e6eb;
+  overflow-wrap: anywhere;
+}
+
+.medios-lista li:last-child {
+  border-bottom: none;
+}
+
+.medios-lista strong {
+  font-weight: 600;
+}
+
+.medios-lista a {
+  color: #17658a;
+  text-decoration: none;
+}
+
+.medios-lista a:hover,
+.medios-lista a:focus-visible {
+  text-decoration: underline;
+}
+
+.medios-lista em {
+  color: #526478;
+  font-weight: normal;
+}
+
+/* =========================
+   PIE DE PAGINA
+   ========================= */
+
+footer {
+  background: #ffffff;
+  padding: 24px 0;
+  color: #617383;
+  font-size: 12px;
+  line-height: 1.7;
+  text-align: center;
+  border-top: 1px solid #dce3e8;
+}
+
+a:focus-visible {
+  outline: 2px solid #48a7ce;
+  outline-offset: 4px;
+}
+
+/* =========================
+   ADAPTACION A TABLETS
+   ========================= */
+
+@media (max-width: 1000px) {
+
+  .principal {
+    gap: 15px 22px;
+  }
+
+  .hero p {
+    font-size: 16px;
+  }
+
+}
+
+/* =========================
+   ADAPTACION A CELULARES
+   ========================= */
+
+@media (max-width: 700px) {
+
+  .contenedor {
+    width: 90%;
+  }
+
+  .logo {
+    width: 260px;
+  }
+
+  .principal {
+    gap: 12px 18px;
+    padding: 14px 0;
+  }
+
+  .principal a {
+    font-size: 12px;
+  }
+
+  .hero {
+    padding: 30px 0;
+  }
+
+  .hero h1 {
+    font-size: 32px;
+    margin-bottom: 16px;
+  }
+
+  .hero p {
+    font-size: 16px;
+  }
+
+  .contenido {
+    padding-top: 22px;
+    padding-bottom: 30px;
+  }
+
+  .contenido h2 {
+    font-size: 23px;
+  }
+
+  .medios-lista {
+    padding-left: 22px;
+    font-size: 14px;
+  }
+
+  .medios-lista li {
+    padding: 12px 0;
+  }
+
+}
+
+</style>
+
 </head>
 
 <body>
+
+<!-- ENCABEZADO -->
+
 <header>
-  <a class="brand" href="index.html">FERNANDO ARIEL MANZANO</a>
-  <nav aria-label="Navegación principal">
-    <a href="index.html">Inicio</a>
-    <a href="investigacion.html">Investigación científica</a>
-    <a href="asesoramiento.html">Servicios profesionales</a>
-    <a href="divulgacion.html">Medios y divulgación</a>
-  </nav>
+
+  <div class="contenedor">
+
+    <div class="marca">
+
+      <img
+        class="logo"
+        src="logo-vision-demografica.webp"
+        alt="Visión Demográfica. Ciencia y conocimiento aplicado"
+        width="2048"
+        height="697"
+      >
+
+    </div>
+
+    <nav class="principal" aria-label="Navegación principal">
+
+      <a href="index.html#como-trabajamos">
+        Cómo trabajamos
+      </a>
+
+      <a href="asesoramiento.html">
+        Casos de aplicación
+      </a>
+
+      <a href="index.html#metodologia">
+        Datos y metodología
+      </a>
+
+      <a href="investigacion.html">
+        Trayectoria científica
+      </a>
+
+      <a href="divulgacion.html" aria-current="page">
+        En los medios
+      </a>
+
+    </nav>
+
+  </div>
+
 </header>
 
 <main>
-  <section class="page">
 
-    <a class="back" href="index.html">← Volver al inicio</a>
+<!-- PRESENTACION -->
 
-    <h1>Medios y divulgación</h1>
+<section class="hero" aria-labelledby="titulo-principal">
+
+  <div class="contenedor">
+
+    <h1 id="titulo-principal">En los medios</h1>
 
     <p>
       Participación en medios de comunicación, entrevistas
@@ -55,7 +343,23 @@
       e inteligencia artificial.
     </p>
 
-    <h2>Publicaciones y participación en medios</h2>
+  </div>
+
+</section>
+
+<!-- CONTENIDO PRINCIPAL -->
+
+<div class="contenedor contenido">
+
+  <a class="volver" href="index.html">
+    ← Volver al inicio
+  </a>
+
+  <section aria-labelledby="titulo-publicaciones">
+
+    <h2 id="titulo-publicaciones">
+      Publicaciones y participación en medios
+    </h2>
 
     <ol class="medios-lista">
 
@@ -120,11 +424,29 @@
     </ol>
 
   </section>
+
+</div>
+
 </main>
 
+<!-- PIE DE PAGINA -->
+
 <footer>
-  © 2026 Fernando Ariel Manzano · Sitio profesional personal
+
+  <div class="contenedor">
+
+    <strong>Visión Demográfica</strong>
+
+    · Ciencia y conocimiento aplicado
+
+    <br>
+
+    © 2026 Fernando Ariel Manzano
+
+  </div>
+
 </footer>
 
 </body>
+
 </html>
