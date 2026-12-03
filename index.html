@@ -92,6 +92,17 @@ nav a {
   transition: color 0.2s;
 }
 
+nav .demo-nav {
+  background: #48a7ce;
+  color: #112c43;
+  padding: 10px 16px;
+  border-radius: 6px;
+  font-weight: bold;
+  margin-left: auto;
+}
+nav .demo-nav:hover { background: #7bc6e5; color: #112c43; }
+@media (max-width: 700px) { nav .demo-nav { margin-left: 0; } }
+
 nav a:hover {
   color: #2688b2;
 }
@@ -465,6 +476,8 @@ footer {
         En los medios
       </a>
 
+      <a class="demo-nav" href="demo.html">Solicitar demo</a>
+
     </nav>
 
   </div>
@@ -495,7 +508,7 @@ footer {
       <div class="acciones">
 
         <a class="boton boton-principal"
-           href="demo.html"
+           href="demo.html">
           Solicitar demo
         </a>
 
