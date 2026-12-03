@@ -1,485 +1,396 @@
 
 <!doctype html>
 <html lang="es">
+
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-
-  <meta name="description" content="Visión Demográfica. Inteligencia demográfica y territorial para identificar oportunidades, anticipar cambios y reducir riesgos en empresas e instituciones.">
-
-  <title>Visión Demográfica | Ciencia y conocimiento aplicado</title>
-
-  <style>
-
-    :root {
-      --azul-oscuro: #102c46;
-      --azul-profundo: #091d30;
-      --celeste: #55b7e8;
-      --blanco: #ffffff;
-      --gris: #d5e1eb;
-    }
-
-    * {
-      box-sizing: border-box;
-    }
-
-    html {
-      scroll-behavior: smooth;
-    }
-
-    body {
-      margin: 0;
-      font-family: Arial, Helvetica, sans-serif;
-      background: var(--blanco);
-      color: var(--azul-oscuro);
-      line-height: 1.6;
-    }
-
-    img {
-      display: block;
-      max-width: 100%;
-      height: auto;
-    }
-
-    a {
-      text-decoration: none;
-    }
-
-    .contenedor {
-      width: min(1240px, 90%);
-      margin: 0 auto;
-    }
-
-    /* =========================
-       ENCABEZADO Y NAVEGACIÓN
-       ========================= */
-
-    header {
-      background: white;
-      border-bottom: 1px solid #e3e9ef;
-      position: sticky;
-      top: 0;
-      z-index: 1000;
-    }
-
-    .barra-superior {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 25px;
-      min-height: 88px;
-      padding: 12px 0;
-    }
-
-    .marca {
-      display: flex;
-      align-items: center;
-      flex-shrink: 0;
-    }
-
-    .logo {
-      width: 245px;
-      max-width: 100%;
-    }
-
-    .marca-texto {
-      font-size: 23px;
-      font-weight: 700;
-      color: var(--azul-oscuro);
-    }
-
-    .marca-texto small {
-      display: block;
-      font-size: 10px;
-      letter-spacing: 1.5px;
-      color: #247ba8;
-    }
-
-    nav {
-      display: flex;
-      align-items: center;
-      gap: 22px;
-    }
-
-    nav a {
-      color: var(--azul-oscuro);
-      font-size: 14px;
-      font-weight: 600;
-    }
-
-    nav a:hover {
-      color: #1680b5;
-    }
-
-    .boton {
-      display: inline-flex;
-      justify-content: center;
-      align-items: center;
-      padding: 14px 24px;
-      border-radius: 7px;
-      font-size: 15px;
-      font-weight: 700;
-      transition: background 0.2s;
-      min-height: 48px;
-      text-align: center;
-    }
-
-    .boton-menu {
-      background: var(--azul-oscuro);
-      color: white;
-    }
-
-    .menu-movil {
-      display: none;
-      border: 1px solid #dce4ed;
-      border-radius: 6px;
-      background: white;
-      color: var(--azul-oscuro);
-      font-size: 25px;
-      padding: 5px 13px;
-      cursor: pointer;
-    }
-
-    /* =========================
-       ENCABEZADO PRINCIPAL
-       ========================= */
-
-    .hero {
-      background: linear-gradient(
-        120deg,
-        var(--azul-profundo),
-        var(--azul-oscuro)
-      );
-      color: white;
-      padding: 85px 0;
-    }
-
-    .hero-contenido {
-      display: grid;
-      grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-      align-items: center;
-      gap: 60px;
-    }
-
-    .etiqueta {
-      display: inline-block;
-      color: #8bd5fa;
-      border: 1px solid #42799b;
-      border-radius: 30px;
-      padding: 7px 14px;
-      font-size: 11px;
-      font-weight: 700;
-      letter-spacing: 1.4px;
-      margin-bottom: 20px;
-    }
-
-    h1 {
-      font-size: clamp(36px, 4.2vw, 62px);
-      line-height: 1.12;
-      letter-spacing: -1.5px;
-      margin: 0 0 24px;
-      font-weight: 750;
-    }
-
-    .descripcion {
-      font-size: 18px;
-      color: var(--gris);
-      max-width: 560px;
-      margin: 0 0 30px;
-    }
-
-    .acciones {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 12px;
-      margin-bottom: 30px;
-    }
-
-    .boton-principal {
-      background: var(--celeste);
-      color: var(--azul-profundo);
-    }
-
-    .boton-principal:hover {
-      background: #8bd5fa;
-    }
-
-    .boton-secundario {
-      color: white;
-      border: 1px solid #7692a8;
-    }
-
-    .boton-secundario:hover {
-      background: rgba(255,255,255,0.10);
-    }
-
-    .autor {
-      font-size: 13px;
-      color: #c3d3e0;
-      line-height: 1.7;
-    }
-
-    .autor strong {
-      color: white;
-      font-size: 14px;
-    }
-
-    .autor a {
-      color: #9edbfa;
-    }
-
-    /* =========================
-       IMAGEN E INDICADORES
-       ========================= */
-
-    .imagen-principal {
-      width: 100%;
-      aspect-ratio: 4 / 3;
-      object-fit: cover;
-      border-radius: 16px;
-      background: #e7eef5;
-    }
-
-    .imagen-alternativa {
-      background: #e7eef5;
-      border-radius: 16px;
-      overflow: hidden;
-    }
-
-    .imagen-alternativa svg {
-      display: block;
-      width: 100%;
-      height: auto;
-    }
-
-    .aclaracion-imagen {
-      font-size: 11px;
-      color: #b7c9d8;
-      margin: 7px 0 0;
-    }
-
-    .indicadores {
-      display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 15px;
-      margin-top: 20px;
-      padding: 20px;
-      border: 1px solid #46647c;
-      border-radius: 12px;
-      background: rgba(255,255,255,0.035);
-    }
-
-    .indicador strong {
-      display: block;
-      color: #75c9f3;
-      font-size: clamp(26px, 3vw, 38px);
-      line-height: 1.2;
-      margin-bottom: 7px;
-    }
-
-    .indicador span {
-      display: block;
-      color: white;
-      font-size: 12px;
-      line-height: 1.4;
-    }
-
-    /* =========================
-       CONTACTO
-       ========================= */
-
-    .contacto {
-      padding: 65px 0;
-      text-align: center;
-      background: #f3f7fa;
-      scroll-margin-top: 100px;
-    }
-
-    .contacto h2 {
-      font-size: clamp(26px, 3vw, 36px);
-      line-height: 1.2;
-      margin: 0 0 15px;
-    }
-
-    .contacto p {
-      max-width: 650px;
-      margin: 0 auto 25px;
-      color: #526478;
-    }
-
-    .contacto .boton {
-      background: var(--azul-oscuro);
-      color: white;
-    }
-
-    /* =========================
-       PIE DE PÁGINA
-       ========================= */
-
-    footer {
-      background: var(--azul-profundo);
-      color: #c3d3e0;
-      padding: 28px 0;
-      font-size: 13px;
-      text-align: center;
-    }
-
-    footer a {
-      color: #9edbfa;
-    }
-
-    /* =========================
-       TABLETS Y CELULARES
-       ========================= */
-
-    @media (max-width: 1050px) {
-
-      .menu-movil {
-        display: block;
-      }
-
-      nav {
-        display: none;
-        position: absolute;
-        top: 100%;
-        left: 0;
-        right: 0;
-        padding: 22px 5%;
-        background: white;
-        border-bottom: 1px solid #dce4ed;
-        box-shadow: 0 8px 15px rgba(0,0,0,0.08);
-        flex-direction: column;
-        align-items: stretch;
-        gap: 18px;
-      }
-
-      nav.abierto {
-        display: flex;
-      }
-
-      .hero-contenido {
-        gap: 30px;
-      }
-
-      .hero {
-        padding: 60px 0;
-      }
-
-    }
-
-    @media (max-width: 760px) {
-
-      .contenedor {
-        width: 90%;
-      }
-
-      .barra-superior {
-        min-height: 72px;
-      }
-
-      .logo {
-        width: 205px;
-      }
-
-      .hero {
-        padding: 42px 0;
-      }
-
-      .hero-contenido {
-        grid-template-columns: minmax(0, 1fr);
-        gap: 32px;
-      }
-
-      h1 {
-        font-size: clamp(32px, 8vw, 44px);
-        letter-spacing: -0.8px;
-      }
-
-      .descripcion {
-        font-size: 16px;
-      }
-
-      .acciones {
-        flex-direction: column;
-      }
-
-      .acciones .boton {
-        width: 100%;
-      }
-
-      .indicadores {
-        gap: 10px;
-        padding: 15px 12px;
-      }
-
-      .indicador strong {
-        font-size: 29px;
-      }
-
-      .indicador span {
-        font-size: 11px;
-      }
-
-      .contacto {
-        padding: 45px 0;
-      }
-
-    }
-
-  </style>
+
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<meta name="description" content="Visión Demográfica. Ciencia y conocimiento aplicado. Inteligencia demográfica y territorial para empresas e instituciones.">
+
+<title>Visión Demográfica | Ciencia y conocimiento aplicado</title>
+
+<style>
+
+* {
+  box-sizing: border-box;
+}
+
+:root {
+  --azul: #112c43;
+  --celeste: #48a7ce;
+  --celeste-claro: #83c9e7;
+  --blanco: #ffffff;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #ffffff;
+  color: var(--azul);
+}
+
+a {
+  text-decoration: none;
+}
+
+.contenedor {
+  width: 92%;
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* MARCA Y ENCABEZADO */
+
+header {
+  background: #ffffff;
+  border-bottom: 1px solid #e1e6eb;
+}
+
+.marca {
+  display: block;
+  padding: 22px 0;
+  color: var(--azul);
+}
+
+.nombre-marca {
+  font-size: 27px;
+  font-weight: bold;
+  margin: 0;
+}
+
+.lema {
+  font-size: 12px;
+  letter-spacing: 0.8px;
+  color: #46798e;
+  margin-top: 6px;
+}
+
+/* MENU DE NAVEGACION */
+
+nav {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 26px;
+  border-top: 1px solid #dce3e8;
+  padding: 17px 0;
+}
+
+nav a {
+  font-size: 14px;
+  color: #344b5d;
+  font-weight: 500;
+}
+
+nav a:hover {
+  color: #2688b2;
+}
+
+/* ENCABEZADO PRINCIPAL */
+
+.hero {
+  background: var(--azul);
+  color: white;
+  padding: 38px 0;
+}
+
+.hero-contenido {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 32px;
+  align-items: start;
+}
+
+.presentacion {
+  min-width: 0;
+}
+
+.etiqueta {
+  color: var(--celeste-claro);
+  font-size: 12px;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin: 4px 0 20px;
+}
+
+h1 {
+  font-size: clamp(30px, 3.4vw, 47px);
+  line-height: 1.2;
+  font-weight: 700;
+  letter-spacing: -0.8px;
+  margin: 0 0 20px;
+}
+
+.descripcion {
+  font-size: 17px;
+  line-height: 1.65;
+  color: #edf4f9;
+  margin: 0 0 23px;
+}
+
+/* BOTONES */
+
+.acciones {
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+}
+
+.boton {
+  display: block;
+  width: 100%;
+  text-align: center;
+  border-radius: 8px;
+  padding: 16px 20px;
+  font-size: 16px;
+  transition: background 0.2s;
+}
+
+.boton-principal {
+  background: var(--celeste);
+  color: #10283e;
+  font-weight: bold;
+  border: 1px solid var(--celeste);
+}
+
+.boton-principal:hover {
+  background: #7bc6e5;
+}
+
+.boton-secundario {
+  background: transparent;
+  border: 1px solid #8ba4b7;
+  color: white;
+}
+
+.boton-secundario:hover {
+  background: #23465e;
+}
+
+/* PRESENTACION PROFESIONAL */
+
+.autoria {
+  font-size: 13px;
+  line-height: 1.6;
+  color: #dceaf4;
+  margin-top: 19px;
+}
+
+.autoria strong {
+  color: #ffffff;
+}
+
+/* MAPA TERRITORIAL */
+
+.panel-visual {
+  min-width: 0;
+}
+
+.mapa {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 18px;
+  background: #ffffff;
+}
+
+/* INDICADORES */
+
+.indicadores {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+  padding: 22px 18px;
+  border: 1px solid #48657b;
+  border-radius: 10px;
+  margin-top: 16px;
+}
+
+.cifra {
+  display: block;
+  color: var(--celeste-claro);
+  font-size: 34px;
+  font-weight: bold;
+  margin-bottom: 17px;
+}
+
+.texto-indicador {
+  display: block;
+  color: #ffffff;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+/* PIE DE PAGINA */
+
+footer {
+  background: #ffffff;
+  padding: 24px 0;
+  color: #617383;
+  font-size: 12px;
+  line-height: 1.7;
+  text-align: center;
+  border-top: 1px solid #dce3e8;
+}
+
+/* ADAPTACION A TABLETS */
+
+@media (max-width: 1000px) {
+
+  .hero-contenido {
+    gap: 24px;
+  }
+
+  h1 {
+    font-size: 35px;
+  }
+
+  .descripcion {
+    font-size: 15px;
+  }
+
+  .indicadores {
+    padding: 18px 13px;
+    gap: 12px;
+  }
+
+  .cifra {
+    font-size: 29px;
+  }
+
+}
+
+/* ADAPTACION A CELULARES */
+
+@media (max-width: 700px) {
+
+  .contenedor {
+    width: 90%;
+  }
+
+  .marca {
+    padding: 20px 0;
+  }
+
+  .nombre-marca {
+    font-size: 24px;
+  }
+
+  .lema {
+    font-size: 10px;
+  }
+
+  nav {
+    gap: 12px 18px;
+    padding: 14px 0;
+  }
+
+  nav a {
+    font-size: 12px;
+  }
+
+  .hero {
+    padding: 28px 0;
+  }
+
+  .hero-contenido {
+    grid-template-columns: 1fr;
+    gap: 26px;
+  }
+
+  .etiqueta {
+    font-size: 11px;
+    margin-bottom: 15px;
+  }
+
+  h1 {
+    font-size: clamp(29px, 7.5vw, 38px);
+    margin-bottom: 16px;
+  }
+
+  .descripcion {
+    font-size: 16px;
+  }
+
+  .boton {
+    padding: 15px;
+    font-size: 15px;
+  }
+
+  .autoria {
+    font-size: 12px;
+  }
+
+  .mapa {
+    border-radius: 12px;
+  }
+
+  .indicadores {
+    gap: 10px;
+    padding: 18px 12px;
+  }
+
+  .cifra {
+    font-size: 28px;
+    margin-bottom: 12px;
+  }
+
+  .texto-indicador {
+    font-size: 11px;
+    overflow-wrap: anywhere;
+  }
+
+}
+
+</style>
+
 </head>
 
 <body>
 
 <header>
 
-  <div class="contenedor barra-superior">
+  <div class="contenedor">
 
     <a class="marca" href="index.html">
 
-      <img
-        class="logo"
-        src="logo-vision-demografica.png"
-        alt="Visión Demográfica"
-        onerror="this.hidden=true; this.nextElementSibling.hidden=false;"
-      >
-
-      <div class="marca-texto" hidden>
+      <div class="nombre-marca">
         Visión Demográfica
-        <small>CIENCIA Y CONOCIMIENTO APLICADO</small>
+      </div>
+
+      <div class="lema">
+        CIENCIA Y CONOCIMIENTO APLICADO
       </div>
 
     </a>
 
-    <button
-      class="menu-movil"
-      id="boton-menu"
-      aria-label="Abrir menú"
-      aria-controls="navegacion"
-      aria-expanded="false"
-      type="button"
-    >☰</button>
+    <nav aria-label="Navegación principal">
 
-    <nav id="navegacion" aria-label="Navegación principal">
+      <a href="asesoramiento.html">
+        Soluciones
+      </a>
 
-      <a href="index.html">Inicio</a>
+      <a href="#como-trabajamos">
+        Cómo trabajamos
+      </a>
 
-      <a href="asesoramiento.html">Soluciones</a>
+      <a href="asesoramiento.html">
+        Casos
+      </a>
 
-      <a href="asesoramiento.html#casos">
-        Casos de aplicación
+      <a href="#metodologia">
+        Metodología
       </a>
 
       <a href="investigacion.html">
-        Investigación científica
-      </a>
-
-      <a href="divulgacion.html">
-        Divulgación
-      </a>
-
-      <a class="boton boton-menu" href="#contacto">
-        Solicitar demo
+        Nosotros
       </a>
 
     </nav>
@@ -490,200 +401,115 @@
 
 <main>
 
-  <section class="hero" aria-labelledby="titulo-principal">
+<section class="hero">
 
-    <div class="contenedor hero-contenido">
+  <div class="contenedor hero-contenido">
 
-      <div>
+    <!-- COLUMNA IZQUIERDA -->
 
-        <span class="etiqueta">
-          INTELIGENCIA DEMOGRÁFICA Y TERRITORIAL
-        </span>
+    <div class="presentacion">
 
-        <h1 id="titulo-principal">
-          Conocer el mercado para tomar mejores decisiones
-        </h1>
-
-        <p class="descripcion">
-          Aplicamos conocimiento científico, análisis de datos
-          y tecnología para identificar oportunidades,
-          anticipar cambios y reducir riesgos en empresas
-          e instituciones.
-        </p>
-
-        <div class="acciones">
-
-          <a class="boton boton-principal" href="#contacto">
-            Solicitar demo
-          </a>
-
-          <a class="boton boton-secundario"
-             href="asesoramiento.html">
-            Ver casos de aplicación
-          </a>
-
-        </div>
-
-        <div class="autor">
-
-          <strong>
-            Desarrollado por el Dr. Fernando Ariel Manzano.
-          </strong>
-
-          <br>
-
-          Doctor en Demografía, economista y sociólogo.
-          Investigador del CONICET.
-
-          <br>
-
-          <a href="investigacion.html">
-            Conocer trayectoria científica
-          </a>
-
-        </div>
-
-      </div>
-
-      <div>
-
-        <img
-          class="imagen-principal"
-          src="imagen-territorial.jpg"
-          alt="Ilustración de análisis demográfico y territorial mediante mapas e indicadores"
-          onerror="this.hidden=true; this.nextElementSibling.hidden=false;"
-        >
-
-        <div class="imagen-alternativa" hidden>
-
-          <svg viewBox="0 0 640 480"
-               xmlns="http://www.w3.org/2000/svg"
-               role="img"
-               aria-label="Representación ilustrativa de un tablero de análisis territorial">
-
-            <rect width="640" height="480" fill="#edf3f8"/>
-
-            <rect width="640" height="48" fill="#173b5b"/>
-
-            <text x="22" y="30"
-                  font-size="17" fill="white"
-                  font-family="Arial">
-              Inteligencia territorial
-            </text>
-
-            <rect x="16" y="65" width="395" height="395"
-                  rx="10" fill="#dce8ee"/>
-
-            <g stroke="#ffffff" stroke-width="3">
-              <path d="M35 85 L150 78 L175 150 L80 175 Z" fill="#75b9d7"/>
-              <path d="M150 78 L270 90 L280 170 L175 150 Z" fill="#317eac"/>
-              <path d="M270 90 L390 80 L395 185 L280 170 Z" fill="#a5cddd"/>
-              <path d="M35 85 L80 175 L65 280 L25 260 Z" fill="#b7d9e7"/>
-              <path d="M80 175 L175 150 L190 245 L65 280 Z" fill="#21618e"/>
-              <path d="M175 150 L280 170 L290 260 L190 245 Z" fill="#4c9bc4"/>
-              <path d="M280 170 L395 185 L380 280 L290 260 Z" fill="#1d5078"/>
-              <path d="M25 260 L65 280 L130 355 L35 440 Z" fill="#76b6d4"/>
-              <path d="M65 280 L190 245 L215 350 L130 355 Z" fill="#9ecbdc"/>
-              <path d="M190 245 L290 260 L310 355 L215 350 Z" fill="#246d9c"/>
-              <path d="M290 260 L380 280 L390 360 L310 355 Z" fill="#69a9cb"/>
-              <path d="M35 440 L130 355 L215 350 L190 440 Z" fill="#b2d4e4"/>
-              <path d="M215 350 L310 355 L390 360 L390 440 L190 440 Z" fill="#367fa9"/>
-            </g>
-
-            <rect x="425" y="65" width="200" height="120"
-                  rx="10" fill="white"/>
-
-            <text x="440" y="90" font-size="13" fill="#173b5b">
-              Demanda potencial
-            </text>
-
-            <g fill="#368dbd">
-              <rect x="445" y="135" width="25" height="32"/>
-              <rect x="487" y="120" width="25" height="47"/>
-              <rect x="529" y="105" width="25" height="62"/>
-              <rect x="571" y="97" width="25" height="70"/>
-            </g>
-
-            <rect x="425" y="200" width="200" height="120"
-                  rx="10" fill="white"/>
-
-            <text x="440" y="225" font-size="13" fill="#173b5b">
-              Evolución del mercado
-            </text>
-
-            <polyline
-              points="440,300 475,280 510,287 550,250 580,258 610,238"
-              fill="none" stroke="#247ba8" stroke-width="4"/>
-
-            <rect x="425" y="335" width="200" height="125"
-                  rx="10" fill="white"/>
-
-            <text x="440" y="360" font-size="13" fill="#173b5b">
-              Perfil demográfico
-            </text>
-
-            <g fill="#559fc5">
-              <rect x="445" y="378" width="145" height="12" rx="3"/>
-              <rect x="445" y="400" width="110" height="12" rx="3"/>
-              <rect x="445" y="422" width="80" height="12" rx="3"/>
-            </g>
-
-          </svg>
-
-        </div>
-
-        <p class="aclaracion-imagen">
-          Representación ilustrativa de herramientas de análisis territorial.
-        </p>
-
-        <div class="indicadores">
-
-          <div class="indicador">
-            <strong>+15</strong>
-            <span>Años de experiencia en investigación</span>
-          </div>
-
-          <div class="indicador">
-            <strong>3</strong>
-            <span>Disciplinas integradas: demografía, economía y sociología</span>
-          </div>
-
-          <div class="indicador">
-            <strong>+60</strong>
-            <span>Artículos científicos</span>
-          </div>
-
-        </div>
-
-      </div>
-
-    </div>
-
-  </section>
-
-  <section class="contacto" id="contacto">
-
-    <div class="contenedor">
-
-      <h2>
-        Conocé cómo podemos ayudarte
-      </h2>
-
-      <p>
-        Cada empresa e institución enfrenta desafíos diferentes.
-        Explorá nuestras herramientas y casos de aplicación
-        para conocer las posibilidades del análisis demográfico
-        y territorial.
+      <p class="etiqueta">
+        Inteligencia demográfica y territorial
       </p>
 
-      <a class="boton"
-         href="asesoramiento.html">
-        Explorar demostraciones
-      </a>
+      <h1>
+        Conocer el mercado para tomar mejores decisiones
+      </h1>
+
+      <p class="descripcion">
+        Aplicamos conocimiento científico, análisis de datos
+        y tecnología para identificar oportunidades,
+        anticipar cambios y reducir riesgos en empresas
+        e instituciones.
+      </p>
+
+      <div class="acciones">
+
+        <a class="boton boton-principal"
+           href="#contacto">
+          Solicitar demo
+        </a>
+
+        <a class="boton boton-secundario"
+           href="asesoramiento.html">
+          Ver casos de aplicación
+        </a>
+
+      </div>
+
+      <p class="autoria">
+
+        <strong>
+          Desarrollado por el Dr. Fernando Ariel Manzano.
+        </strong>
+
+        Doctor en Demografía, economista y sociólogo.
+        Investigador del CONICET.
+
+      </p>
 
     </div>
 
-  </section>
+    <!-- COLUMNA DERECHA -->
+
+    <div class="panel-visual">
+
+      <img
+        class="mapa"
+        src="mapa-territorial.jpg"
+        alt="Mapa ilustrativo de la distribución territorial de viviendas en la Ciudad de Buenos Aires"
+        width="355"
+        height="266"
+      >
+
+      <div class="indicadores">
+
+        <div>
+
+          <span class="cifra">+15</span>
+
+          <span class="texto-indicador">
+            Años de experiencia en investigación
+          </span>
+
+        </div>
+
+        <div>
+
+          <span class="cifra">3</span>
+
+          <span class="texto-indicador">
+            Disciplinas integradas
+          </span>
+
+        </div>
+
+        <div>
+
+          <span class="cifra">+60</span>
+
+          <span class="texto-indicador">
+            Artículos científicos
+          </span>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- ESPACIOS RESERVADOS PARA LAS PROXIMAS SECCIONES -->
+
+<div id="como-trabajamos"></div>
+
+<div id="metodologia"></div>
+
+<div id="contacto"></div>
 
 </main>
 
@@ -691,59 +517,18 @@
 
   <div class="contenedor">
 
-    © 2026 Visión Demográfica · Dr. Fernando Ariel Manzano
+    <strong>Visión Demográfica</strong>
+
+    · Ciencia y conocimiento aplicado
 
     <br>
 
-    Ciencia y conocimiento aplicado · Argentina
-
-    <br>
-
-    <a href="investigacion.html">Trayectoria científica</a>
-    ·
-    <a href="divulgacion.html">Medios y divulgación</a>
+    © 2026 Fernando Ariel Manzano
 
   </div>
 
 </footer>
 
-<script>
-
-  const botonMenu = document.getElementById('boton-menu');
-  const navegacion = document.getElementById('navegacion');
-
-  botonMenu.addEventListener('click', function () {
-
-    const abierto = navegacion.classList.toggle('abierto');
-
-    botonMenu.setAttribute('aria-expanded', abierto);
-
-    botonMenu.setAttribute(
-      'aria-label',
-      abierto ? 'Cerrar menú' : 'Abrir menú'
-    );
-
-    botonMenu.textContent = abierto ? '✕' : '☰';
-
-  });
-
-  navegacion.querySelectorAll('a').forEach(function (enlace) {
-
-    enlace.addEventListener('click', function () {
-
-      navegacion.classList.remove('abierto');
-
-      botonMenu.setAttribute('aria-expanded', 'false');
-
-      botonMenu.setAttribute('aria-label', 'Abrir menú');
-
-      botonMenu.textContent = '☰';
-
-    });
-
-  });
-
-</script>
-
 </body>
+
 </html>
