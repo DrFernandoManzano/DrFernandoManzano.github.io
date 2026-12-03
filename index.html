@@ -45,7 +45,7 @@ a {
   margin: auto;
 }
 
-/* MARCA Y ENCABEZADO */
+/* ENCABEZADO Y LOGO */
 
 header {
   background: #ffffff;
@@ -53,22 +53,15 @@ header {
 }
 
 .marca {
+  display: inline-block;
+  padding: 15px 0;
+}
+
+.logo {
   display: block;
-  padding: 22px 0;
-  color: var(--azul);
-}
-
-.nombre-marca {
-  font-size: 27px;
-  font-weight: bold;
-  margin: 0;
-}
-
-.lema {
-  font-size: 12px;
-  letter-spacing: 0.8px;
-  color: #46798e;
-  margin-top: 6px;
+  width: 320px;
+  max-width: 100%;
+  height: auto;
 }
 
 /* MENU DE NAVEGACION */
@@ -174,7 +167,7 @@ h1 {
   background: #23465e;
 }
 
-/* PRESENTACION PROFESIONAL */
+/* TRAYECTORIA PROFESIONAL */
 
 .autoria {
   font-size: 13px;
@@ -201,7 +194,7 @@ h1 {
   background: #ffffff;
 }
 
-/* INDICADORES */
+/* INDICADORES DE CREDIBILIDAD */
 
 .indicadores {
   display: grid;
@@ -276,15 +269,14 @@ footer {
   }
 
   .marca {
-    padding: 20px 0;
+    display: block;
+    padding: 12px 0;
   }
 
-  .nombre-marca {
-    font-size: 24px;
-  }
-
-  .lema {
-    font-size: 10px;
+  .logo {
+    width: 260px;
+    max-width: 100%;
+    height: auto;
   }
 
   nav {
@@ -361,13 +353,13 @@ footer {
 
     <a class="marca" href="index.html">
 
-      <div class="nombre-marca">
-        Visión Demográfica
-      </div>
-
-      <div class="lema">
-        CIENCIA Y CONOCIMIENTO APLICADO
-      </div>
+      <img
+        class="logo"
+        src="logo-vision-demografica.webp"
+        alt="Visión Demográfica. Ciencia y conocimiento aplicado"
+        width="2048"
+        height="697"
+      >
 
     </a>
 
@@ -503,7 +495,7 @@ footer {
 
 </section>
 
-<!-- ESPACIOS RESERVADOS PARA LAS PROXIMAS SECCIONES -->
+<!-- PROXIMAS SECCIONES -->
 
 <div id="como-trabajamos"></div>
 
