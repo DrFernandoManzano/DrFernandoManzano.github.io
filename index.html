@@ -5,13 +5,18 @@
 <head>
 
 <meta charset="utf-8">
+
 <meta name="viewport" content="width=device-width, initial-scale=1">
 
-<meta name="description" content="Visión Demográfica. Ciencia y conocimiento aplicado. Inteligencia demográfica y territorial sustentada en la trayectoria científica del Dr. Fernando Ariel Manzano.">
+<meta name="description" content="Visión Demográfica. Conocimiento científico para mejores decisiones. Análisis demográfico, económico, social y territorial.">
 
 <title>Visión Demográfica | Ciencia y conocimiento aplicado</title>
 
 <style>
+
+/* =========================
+   CONFIGURACION GENERAL
+   ========================= */
 
 * {
   box-sizing: border-box;
@@ -68,7 +73,7 @@ header {
 }
 
 /* =========================
-   MENU DE NAVEGACION
+   MENU PRINCIPAL
    ========================= */
 
 nav {
@@ -92,7 +97,7 @@ nav a:hover {
 }
 
 /* =========================
-   ENCABEZADO PRINCIPAL
+   SECCION PRINCIPAL
    ========================= */
 
 .hero {
@@ -104,36 +109,31 @@ nav a:hover {
 .hero-contenido {
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-  gap: 32px;
-  align-items: start;
+  gap: 40px;
+  align-items: center;
 }
+
+/* =========================
+   COLUMNA IZQUIERDA
+   ========================= */
 
 .presentacion {
   min-width: 0;
 }
 
-.etiqueta {
-  color: var(--celeste-claro);
-  font-size: 12px;
-  font-weight: bold;
-  text-transform: uppercase;
-  letter-spacing: 0.5px;
-  margin: 4px 0 20px;
-}
-
 h1 {
-  font-size: clamp(30px, 3.4vw, 47px);
+  font-size: clamp(32px, 3.5vw, 48px);
   line-height: 1.2;
   font-weight: 700;
   letter-spacing: -0.8px;
-  margin: 0 0 20px;
+  margin: 0 0 25px;
 }
 
 .descripcion {
-  font-size: 17px;
-  line-height: 1.65;
+  font-size: 18px;
+  line-height: 1.7;
   color: #edf4f9;
-  margin: 0 0 23px;
+  margin: 0 0 30px;
 }
 
 /* =========================
@@ -178,47 +178,7 @@ h1 {
 }
 
 /* =========================
-   TRAYECTORIA CIENTIFICA
-   ========================= */
-
-.autoria {
-  margin-top: 25px;
-  padding-top: 20px;
-  border-top: 1px solid #48657b;
-  font-size: 14px;
-  line-height: 1.65;
-  color: #dceaf4;
-}
-
-.titulo-trayectoria {
-  font-size: 21px;
-  line-height: 1.35;
-  color: var(--celeste-claro);
-  font-weight: 600;
-  margin: 0 0 12px;
-}
-
-.autoria p {
-  margin: 0 0 8px;
-}
-
-.autoria strong {
-  color: #ffffff;
-}
-
-.enlace-trayectoria {
-  display: inline-block;
-  color: var(--celeste-claro);
-  font-size: 13px;
-  margin-top: 6px;
-}
-
-.enlace-trayectoria:hover {
-  text-decoration: underline;
-}
-
-/* =========================
-   MAPA TERRITORIAL
+   COLUMNA DERECHA
    ========================= */
 
 .panel-visual {
@@ -234,17 +194,52 @@ h1 {
 }
 
 /* =========================
-   INDICADORES DE CREDIBILIDAD
+   TRAYECTORIA CIENTIFICA
+   ========================= */
+
+.autoria {
+  margin-top: 20px;
+  font-size: 15px;
+  line-height: 1.6;
+  color: #edf4f9;
+}
+
+.autoria p {
+  margin: 0 0 8px;
+}
+
+.autoria strong {
+  color: #ffffff;
+  font-weight: 700;
+}
+
+.formacion {
+  font-size: 14px;
+  color: #dceaf4;
+}
+
+.enlace-trayectoria {
+  display: inline-block;
+  color: var(--celeste-claro);
+  font-size: 13px;
+  margin-top: 3px;
+}
+
+.enlace-trayectoria:hover {
+  text-decoration: underline;
+}
+
+/* =========================
+   INDICADORES DE TRAYECTORIA
    ========================= */
 
 .indicadores {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 18px;
-  padding: 22px 18px;
-  border: 1px solid #48657b;
-  border-radius: 10px;
-  margin-top: 16px;
+  padding: 18px 0 0;
+  border-top: 1px solid #48657b;
+  margin-top: 18px;
 }
 
 .cifra {
@@ -252,7 +247,7 @@ h1 {
   color: var(--celeste-claro);
   font-size: 34px;
   font-weight: bold;
-  margin-bottom: 17px;
+  margin-bottom: 10px;
 }
 
 .texto-indicador {
@@ -283,32 +278,35 @@ footer {
 @media (max-width: 1000px) {
 
   .hero-contenido {
-    gap: 24px;
+    gap: 26px;
   }
 
   h1 {
-    font-size: 35px;
+    font-size: 36px;
   }
 
   .descripcion {
-    font-size: 15px;
+    font-size: 16px;
   }
 
   nav {
     gap: 15px 22px;
   }
 
+  .autoria {
+    font-size: 14px;
+  }
+
+  .formacion {
+    font-size: 13px;
+  }
+
   .indicadores {
-    padding: 18px 13px;
     gap: 12px;
   }
 
   .cifra {
     font-size: 29px;
-  }
-
-  .titulo-trayectoria {
-    font-size: 19px;
   }
 
 }
@@ -343,26 +341,22 @@ footer {
   }
 
   .hero {
-    padding: 28px 0;
+    padding: 30px 0;
   }
 
   .hero-contenido {
     grid-template-columns: minmax(0, 1fr);
-    gap: 26px;
-  }
-
-  .etiqueta {
-    font-size: 11px;
-    margin-bottom: 15px;
+    gap: 30px;
   }
 
   h1 {
-    font-size: clamp(29px, 7.5vw, 38px);
-    margin-bottom: 16px;
+    font-size: clamp(30px, 7.5vw, 39px);
+    margin-bottom: 20px;
   }
 
   .descripcion {
     font-size: 16px;
+    margin-bottom: 24px;
   }
 
   .boton {
@@ -370,28 +364,28 @@ footer {
     font-size: 15px;
   }
 
-  .autoria {
-    font-size: 13px;
-    margin-top: 22px;
-    padding-top: 18px;
-  }
-
-  .titulo-trayectoria {
-    font-size: 18px;
-  }
-
   .mapa {
     border-radius: 12px;
   }
 
+  .autoria {
+    font-size: 14px;
+    margin-top: 18px;
+  }
+
+  .formacion {
+    font-size: 13px;
+  }
+
   .indicadores {
-    gap: 10px;
-    padding: 18px 12px;
+    gap: 12px;
+    padding-top: 18px;
+    margin-top: 18px;
   }
 
   .cifra {
     font-size: 28px;
-    margin-bottom: 12px;
+    margin-bottom: 8px;
   }
 
   .texto-indicador {
@@ -401,7 +395,9 @@ footer {
 
 }
 
-/* PANTALLAS MUY PEQUEÑAS */
+/* =========================
+   PANTALLAS MUY PEQUEÑAS
+   ========================= */
 
 @media (max-width: 350px) {
 
@@ -426,11 +422,11 @@ footer {
 
 <body>
 
+<!-- ENCABEZADO -->
+
 <header>
 
   <div class="contenedor">
-
-    <!-- LOGO SIN ENLACE -->
 
     <div class="marca">
 
@@ -484,21 +480,17 @@ footer {
 
   <div class="contenedor hero-contenido">
 
-    <!-- COLUMNA IZQUIERDA -->
+    <!-- COLUMNA IZQUIERDA: PROPUESTA COMERCIAL -->
 
     <div class="presentacion">
 
-      <p class="etiqueta">
-        Inteligencia demográfica y territorial
-      </p>
-
       <h1 id="titulo-principal">
-        Conocer el mercado para tomar mejores decisiones
+        Conocimiento científico para mejores decisiones
       </h1>
 
       <p class="descripcion">
-        Aplicamos conocimiento científico, análisis de datos
-        y tecnología para identificar oportunidades,
+        Integramos análisis demográfico, económico,
+        social y territorial para identificar oportunidades,
         anticipar cambios y reducir riesgos en empresas
         e instituciones.
       </p>
@@ -517,13 +509,23 @@ footer {
 
       </div>
 
-      <!-- NUEVA PRESENTACION PROFESIONAL -->
+    </div>
+
+    <!-- COLUMNA DERECHA: MAPA Y TRAYECTORIA -->
+
+    <div class="panel-visual">
+
+      <img
+        class="mapa"
+        src="mapa-territorial.jpg"
+        alt="Mapa de distribución territorial de viviendas en la Ciudad de Buenos Aires"
+        width="355"
+        height="266"
+      >
+
+      <!-- PRESENTACION PROFESIONAL -->
 
       <div class="autoria">
-
-        <h2 class="titulo-trayectoria">
-          De la investigación científica a la toma de decisiones
-        </h2>
 
         <p>
           Visión Demográfica se sustenta en la trayectoria
@@ -531,7 +533,7 @@ footer {
           <strong>Dr. Fernando Ariel Manzano.</strong>
         </p>
 
-        <p>
+        <p class="formacion">
           Doctor en Demografía, economista y sociólogo.
           Investigador del CONICET.
         </p>
@@ -542,20 +544,6 @@ footer {
         </a>
 
       </div>
-
-    </div>
-
-    <!-- COLUMNA DERECHA -->
-
-    <div class="panel-visual">
-
-      <img
-        class="mapa"
-        src="mapa-territorial.jpg"
-        alt="Mapa ilustrativo de la distribución territorial de viviendas en la Ciudad de Buenos Aires"
-        width="355"
-        height="266"
-      >
 
       <!-- INDICADORES DE TRAYECTORIA -->
 
@@ -608,6 +596,8 @@ footer {
 <div id="contacto"></div>
 
 </main>
+
+<!-- PIE DE PAGINA -->
 
 <footer>
 
