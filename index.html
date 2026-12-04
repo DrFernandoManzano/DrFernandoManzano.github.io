@@ -440,6 +440,8 @@ footer {
 @media (max-width: 1000px) { .diferencial-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 550px) { .diferencial { padding: 32px 0; } .diferencial-grid { grid-template-columns: 1fr; gap: 12px; } }
 
+
+[hidden]{display:none!important}.marca{padding:6px 0}.logo{width:270px}nav{padding:10px 0;gap:22px}nav a[aria-current]{font-weight:700;color:var(--azul)}.hero{padding:42px 0}.visor-carrusel{background:white;border-radius:14px;overflow:hidden}.slide{margin:0}.slide img{display:block;width:100%;height:clamp(220px,28vw,350px);object-fit:contain;background:white}.slide figcaption{background:#eaf2f6;color:var(--azul);padding:12px;text-align:center;font-weight:700;font-size:15px}.controles{display:flex;align-items:center;justify-content:center;gap:12px;margin-top:12px}.controles button{border:1px solid #8ba4b7;background:transparent;color:white;border-radius:5px;padding:6px 12px;cursor:pointer;font:inherit}.controles button:hover{background:#23465e}.respaldo,.tecnologia{background:#f0f4f6;padding:34px 0}.respaldo-grid{display:grid;grid-template-columns:1.2fr 1fr;gap:36px;align-items:center}.etiqueta{color:#247a9e;font-size:12px;font-weight:700;letter-spacing:1.5px}.respaldo h2,.tecnologia h2{font-size:clamp(23px,2.5vw,30px);margin:8px 0 12px}.respaldo p,.tecnologia p{line-height:1.65;color:#344b5d}.respaldo a{display:inline-block;color:#176887;font-weight:600;font-size:14px;margin-top:8px}.respaldo .indicadores{border:0;margin:0;padding:0}.respaldo .cifra{color:#247a9e}.respaldo .texto-indicador{color:#344b5d}.capacidades{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 36px}.capacidad{display:flex;gap:15px;padding:20px 0;border-bottom:1px solid #dce3e8}.capacidad:last-child{grid-column:1/-1;border:0}.capacidad svg{width:32px;height:32px;flex:none;color:#247a9e}.capacidad h3{margin:0 0 6px;font-size:18px}.capacidad p{margin:0;color:#344b5d;line-height:1.6;font-size:15px}.tecnologia p{max-width:950px;margin-bottom:0}a:focus-visible,button:focus-visible{outline:3px solid #e6a447;outline-offset:3px}@media(max-width:700px){.respaldo-grid,.capacidades{grid-template-columns:1fr;gap:12px}.logo{width:235px}nav{gap:12px}.hero{padding:30px 0}.slide img{height:240px}.capacidad:last-child{grid-column:auto}.respaldo .indicadores{margin-top:16px}}
 </style>
 
 </head>
@@ -468,7 +470,7 @@ footer {
 <!-- NUEVO MENU PRINCIPAL -->
 
 <nav aria-label="Navegación principal">
-  <a href="index.html">Inicio</a>
+  <a href="index.html" aria-current="page">Inicio</a>
 
   <a href="como-trabajamos.html">Cómo trabajamos</a>
 
@@ -509,12 +511,7 @@ footer {
         Conocimiento científico para mejores decisiones
       </h1>
 
-      <p class="descripcion">
-        Integramos análisis demográfico, económico,
-        social y territorial para identificar oportunidades,
-        anticipar cambios y reducir riesgos en empresas
-        e instituciones.
-      </p>
+      <p class="descripcion">Aplicamos la investigación científica a la resolución de problemas concretos de empresas e instituciones. Integramos conocimientos de demografía, economía y sociología para comprender los factores que condicionan sus resultados, anticipar cambios y fundamentar decisiones.</p>
 
       
 <div class="acciones">
@@ -524,99 +521,13 @@ footer {
 
     </div>
 
-    <!-- COLUMNA DERECHA: MAPA Y TRAYECTORIA -->
-
-    <div class="panel-visual">
-
-      <img
-        class="mapa"
-        src="mapa-territorial.jpg"
-        alt="Mapa de distribución territorial de viviendas en la Ciudad de Buenos Aires"
-        width="355"
-        height="266"
-      >
-
-      <!-- PRESENTACION PROFESIONAL -->
-
-      <div class="autoria">
-
-        <p>
-          Visión Demográfica se sustenta en la trayectoria
-          científica y profesional del
-          <strong>Dr. Fernando Ariel Manzano.</strong>
-        </p>
-
-        <p class="formacion">
-          Doctor en Demografía, economista y sociólogo.
-          Investigador del CONICET.
-        </p>
-
-        <a class="enlace-trayectoria"
-           href="investigacion.html">
-          Conocer trayectoria científica →
-        </a>
-
-      </div>
-
-      <!-- INDICADORES DE TRAYECTORIA -->
-
-      <div class="indicadores">
-
-        <div>
-
-          <span class="cifra">+15</span>
-
-          <span class="texto-indicador">
-            Años de experiencia en investigación
-          </span>
-
-        </div>
-
-        <div>
-
-          <span class="cifra">3</span>
-
-          <span class="texto-indicador">
-            Disciplinas integradas
-          </span>
-
-        </div>
-
-        <div>
-
-          <span class="cifra">+60</span>
-
-          <span class="texto-indicador">
-            Artículos científicos
-          </span>
-
-        </div>
-
-      </div>
-
-    </div>
-
-  </div>
-
-</section>
-
-
-<!-- NUESTRO DIFERENCIAL -->
-<section class="diferencial" id="nuestro-diferencial" aria-labelledby="titulo-diferencial">
-  <div class="contenedor">
-    <p class="etiqueta">NUESTRO DIFERENCIAL</p>
-    <h2 id="titulo-diferencial">Más datos no siempre significan mejores decisiones</h2>
-    <p class="intro">Aplicamos conocimiento científico especializado para comprender cada problema, identificar oportunidades y reducir riesgos. Desarrollamos análisis a medida, en lugar de ofrecer soluciones estandarizadas.</p>
-    <div class="diferencial-grid">
-      <article class="diferencial-tarjeta"><h3>Fundamento científico</h3><p>Identificamos los factores relevantes para cada decisión.</p></article>
-      <article class="diferencial-tarjeta"><h3>Información confiable</h3><p>Evaluamos la calidad y pertinencia de los datos para reducir errores.</p></article>
-     <article class="diferencial-tarjeta"><h3>Tecnología con criterio científico</h3><p>Integramos herramientas estadísticas, geoespaciales e inteligencia artificial bajo criterios metodológicos especializados.</p></article>
-      <article class="diferencial-tarjeta"><h3>Resultados transparentes</h3><p>Explicitamos los alcances, limitaciones e incertidumbre para decidir con mayor confianza.</p></article>
-    </div>
-    <p class="diferencial-cierre">La tecnología amplía las posibilidades de análisis. El conocimiento científico permite saber qué analizar, cómo hacerlo y cómo interpretar los resultados para tomar mejores decisiones.</p>
-  </div>
-</section>
-
+    <div class="panel-visual" aria-label="Ejemplos de investigación aplicada">
+<div class="visor-carrusel"><figure class="slide" ><img src="visor-mercados.webp" alt="Inteligencia demográfica de mercados"><figcaption>Inteligencia demográfica de mercados</figcaption></figure><figure class="slide" hidden><img src="visor-inmobiliario.webp" alt="Potencial de desarrollo inmobiliario"><figcaption>Potencial de desarrollo inmobiliario</figcaption></figure><figure class="slide" hidden><img src="visor-educacion.webp" alt="Proyección de la demanda educativa"><figcaption>Proyección de la demanda educativa</figcaption></figure><figure class="slide" hidden><img src="visor-envejecimiento.webp" alt="Distribución territorial del envejecimiento"><figcaption>Distribución territorial del envejecimiento</figcaption></figure></div>
+<div class="controles"><button type="button" id="anterior" aria-label="Imagen anterior">‹</button><span id="contador" aria-live="polite">1 / 4</span><button type="button" id="siguiente" aria-label="Imagen siguiente">›</button><button type="button" id="pausa" aria-pressed="false">Pausar</button></div>
+</div></div></section>
+<section class="respaldo"><div class="contenedor respaldo-grid"><div><p class="etiqueta">RESPALDO CIENTÍFICO</p><h2>Una trayectoria científica que respalda cada análisis</h2><p>Los análisis de Visión Demográfica están a cargo del <strong>Dr. Fernando Ariel Manzano</strong>, investigador del CONICET, doctor en Demografía, economista y sociólogo.</p><a href="investigacion.html">Conocer trayectoria científica →</a><br><a href="https://bicyt.conicet.gov.ar/fichas/p/fernando-manzano" target="_blank" rel="noopener noreferrer">Consultar perfil oficial del CONICET ↗</a></div><div class="indicadores"><div><span class="cifra">+15</span><span class="texto-indicador">Años de experiencia en investigación</span></div><div><span class="cifra">3</span><span class="texto-indicador">Disciplinas integradas</span></div><div><span class="cifra">+60</span><span class="texto-indicador">Artículos científicos</span></div></div></div></section>
+<section class="diferencial" id="nuestro-diferencial"><div class="contenedor"><p class="etiqueta">NUESTRO DIFERENCIAL</p><h2>Más datos no siempre significan mejores decisiones</h2><p class="intro">La disponibilidad de información y tecnología no garantiza la calidad de un análisis. El conocimiento especializado permite formular las preguntas adecuadas, seleccionar las fuentes pertinentes y obtener resultados fundamentados.</p><div class="capacidades"><article class="capacidad"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></svg><div><h3>Formulación del problema</h3><p>Identificamos qué necesitamos explicar y qué factores debemos analizar.</p></div></article><article class="capacidad"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 4 16 4 16 0V5M4 12c0 4 16 4 16 0"/></svg><div><h3>Investigación de fuentes</h3><p>Buscamos exhaustivamente, contrastamos y evaluamos la calidad y pertinencia de la información.</p></div></article><article class="capacidad"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/><path d="M10 6h8v8M6 10v8h8"/></svg><div><h3>Diseño metodológico</h3><p>Desarrollamos métodos específicos para las características de cada problema.</p></div></article><article class="capacidad"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="m8 13 3 3 5-6M9 4V2h6v2"/></svg><div><h3>Validación de resultados</h3><p>Contrastamos hipótesis y evaluamos la consistencia, los alcances y las limitaciones de los resultados.</p></div></article><article class="capacidad"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 19h18M5 16l5-6 4 3 6-8M15 5h5v5"/></svg><div><h3>Interpretación especializada</h3><p>Interpretamos los resultados desde el conocimiento demográfico, económico y social, considerando sus implicancias para cada decisión.</p></div></article></div><p class="diferencial-cierre">No vendemos únicamente información o herramientas tecnológicas. Aplicamos conocimiento científico para comprender problemas y fundamentar decisiones.</p></div></section>
+<section class="tecnologia"><div class="contenedor"><h2>Tecnología al servicio del conocimiento científico</h2><p>La inteligencia artificial y las herramientas estadísticas y geoespaciales amplían nuestras capacidades de investigación y análisis, pero no sustituyen el conocimiento especializado, el rigor metodológico ni la validación de los resultados.</p></div></section>
 <!-- ESPACIOS RESERVADOS PARA PROXIMAS SECCIONES -->
 
 <div id="como-trabajamos"></div>
@@ -701,6 +612,7 @@ footer {
 
 <!-- FIN BOTON FLOTANTE DE WHATSAPP -->
 
+<script>(()=>{const slides=[...document.querySelectorAll('.slide')],count=document.getElementById('contador'),pause=document.getElementById('pausa');let i=0,t=null,stopped=matchMedia('(prefers-reduced-motion: reduce)').matches;function show(n){i=(n+slides.length)%slides.length;slides.forEach((s,j)=>s.hidden=j!==i);count.textContent=`${i+1} / ${slides.length}`;}function sync(){clearInterval(t);pause.textContent=stopped?'Reproducir':'Pausar';pause.setAttribute('aria-pressed',String(stopped));if(!stopped)t=setInterval(()=>show(i+1),6500);}document.getElementById('anterior').onclick=()=>{show(i-1);sync()};document.getElementById('siguiente').onclick=()=>{show(i+1);sync()};pause.onclick=()=>{stopped=!stopped;sync()};sync();})();</script>
 </body>
 
 </html>
