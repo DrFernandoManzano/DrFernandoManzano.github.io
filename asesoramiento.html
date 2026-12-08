@@ -1,15 +1,12 @@
 
-<!doctype html>
+<!DOCTYPE html>
+
 <html lang="es">
 <head>
-
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-
-<meta name="description" content="Casos de aplicación del conocimiento demográfico, económico, social y territorial para mejorar la toma de decisiones en empresas e instituciones.">
-
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="Casos de aplicación del conocimiento demográfico, económico, social y territorial para mejorar la toma de decisiones en empresas e instituciones." name="description"/>
 <title>Casos de aplicación | Visión Demográfica</title>
-
 <style>
 
 /* CONFIGURACION GENERAL */
@@ -315,246 +312,143 @@ footer {
   .principal a.demo-nav { margin-left: 0; }
 }
 
+
+.contenido {max-width:1200px;padding:42px 0 48px}
+.hero {padding:44px 0}
+.categoria {font-size:12px;text-transform:uppercase;letter-spacing:1.2px;font-weight:bold;color:#17658a;margin-bottom:10px}
+.hero-etiqueta {color:#83c9e7}
+.titulo-casos {font-size:30px;margin:0 0 10px;line-height:1.25}
+.aviso {color:#526478;font-size:14px;max-width:950px;margin:0 0 24px}
+.filtros {display:flex;flex-wrap:wrap;gap:10px;margin-bottom:28px}
+.filtros button {font:inherit;font-size:14px;cursor:pointer;border:1px solid #b9c9d3;background:white;color:#112c43;border-radius:5px;padding:9px 14px}
+.filtros button[aria-pressed=true] {background:#112c43;color:white;border-color:#112c43}
+button:focus-visible,summary:focus-visible {outline:2px solid #48a7ce;outline-offset:3px}
+.casos-aplicacion {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;align-items:start}
+.caso {padding:0;margin:0;border:1px solid #dce4ed;background:white;overflow:hidden;border-radius:8px}
+.caso[hidden] {display:none}
+.caso-imagen {width:100%;height:270px;object-fit:contain;display:block;background:#edf3f6}
+.sin-captura {display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:28px;gap:12px;color:#17658a}
+.sin-captura strong {font-size:24px;color:#112c43;line-height:1.3}
+.caso-cuerpo {padding:24px}
+.caso h2 {font-size:23px;margin:0 0 12px}
+.caso p {font-size:15px}
+.pregunta {font-weight:bold}
+.caso details {border-top:1px solid #dce4ed;padding:12px 0;margin-top:16px}
+.caso summary {cursor:pointer;font-weight:bold;color:#17658a}
+.caso details p,.caso details li {font-size:14px}
+.cierre {background:#eef4f5;padding:38px 0}
+.cierre h2,.contacto h2 {font-size:30px;line-height:1.3;margin:0 0 14px}
+.cierre p {margin:0;max-width:950px}
+.contacto {background:#112c43;color:white;text-align:center;padding:42px 0}
+.contacto .boton-visor {background:#48a7ce;color:#112c43}
+@media(max-width:700px){.casos-aplicacion{grid-template-columns:1fr}.caso-imagen{height:220px}.caso-cuerpo{padding:20px}.titulo-casos,.cierre h2,.contacto h2{font-size:25px}}
 </style>
-
 </head>
-
 <body>
-
 <!-- ENCABEZADO -->
-
 <header>
-
-  <div class="contenedor">
-
-    <div class="marca">
-
-      <img
-        class="logo"
-        src="logo-vision-demografica.webp"
-        alt="Visión Demográfica. Ciencia y conocimiento aplicado"
-        width="2048"
-        height="697"
-      >
-
-    </div>
-
-   
-<nav class="principal" aria-label="Navegación principal">
-  <a href="index.html">Inicio</a>
-
-  <a href="como-trabajamos.html">Cómo trabajamos</a>
-
-  <a href="asesoramiento.html" aria-current="page">
+<div class="contenedor">
+<div class="marca">
+<img alt="Visión Demográfica. Ciencia y conocimiento aplicado" class="logo" height="697" src="logo-vision-demografica.webp" width="2048"/>
+</div>
+<nav aria-label="Navegación principal" class="principal">
+<a href="index.html">Inicio</a>
+<a href="como-trabajamos.html">Cómo trabajamos</a>
+<a aria-current="page" href="asesoramiento.html">
     Casos de aplicación
   </a>
-
-  
-
-      <a href="investigacion.html">
+<a href="investigacion.html">
         Trayectoria científica
       </a>
-
-      <a href="divulgacion.html">
+<a href="divulgacion.html">
         En los medios
       </a>
-
-      <a class="demo-nav" href="demo.html">Solicitar demo</a>
-
-    </nav>
-
-  </div>
-
+<a class="demo-nav" href="demo.html">Solicitar demo</a>
+</nav>
+</div>
 </header>
-
 <main>
-
 <!-- PRESENTACION -->
-
-<section class="hero" aria-labelledby="titulo-principal">
-
-  <div class="contenedor">
-
-    <h1 id="titulo-principal">Casos de aplicación</h1>
-
-    <p>
-      Ejemplos concretos de cómo el conocimiento demográfico,
-      económico, social y territorial permite identificar
-      oportunidades, anticipar cambios y mejorar la toma
-      de decisiones en empresas e instituciones.
-    </p>
-
-  </div>
-
+<section aria-labelledby="titulo-principal" class="hero">
+<div class="contenedor">
+<div class="categoria hero-etiqueta">Casos de aplicación</div><h1 id="titulo-principal">Del conocimiento científico a las decisiones concretas</h1>
+<p>Explorá cómo aplicamos el conocimiento demográfico, económico, social y territorial para identificar oportunidades, anticipar cambios y orientar decisiones.</p>
+</div>
 </section>
-
 <!-- CONTENIDO PRINCIPAL -->
-
 <div class="contenedor contenido">
 
-  <a class="volver" href="index.html">
-    ← Volver al inicio
-  </a>
-
-  <section class="casos-aplicacion" aria-label="Casos de aplicación desarrollados">
-
-    <!-- INICIO CASO 1 -->
-
-    <article class="caso">
-
-      <h2>01. Planificación de la oferta educativa</h2>
-
-      <p class="destinatarios">
+<h2 class="titulo-casos">Explorá nuestras aplicaciones</h2><p class="aviso">Los mapas y visores presentados tienen fines ilustrativos. Por razones de confidencialidad, no se exponen los estudios específicos realizados para nuestros clientes.</p><div aria-label="Filtrar por sector" class="filtros" role="group"><button aria-pressed="true" data-filtro="todos" type="button">Todos</button><button aria-pressed="false" data-filtro="educacion" type="button">Educación</button><button aria-pressed="false" data-filtro="consumo" type="button">Comercio y consumo</button><button aria-pressed="false" data-filtro="inmobiliario" type="button">Mercado inmobiliario</button><button aria-pressed="false" data-filtro="salud" type="button">Economía plateada y salud</button></div><section aria-label="Casos de aplicación desarrollados" class="casos-aplicacion">
+<!-- INICIO CASO 1 -->
+<article class="caso" data-sector="educacion"><img alt="Captura del visor: 01. Planificación de la oferta educativa" class="caso-imagen" loading="lazy" src="visor-educacion.webp"/><div class="caso-cuerpo"><div class="categoria">Educación</div><h2>01. Planificación de la oferta educativa</h2><p class="pregunta">¿Dónde abrir un establecimiento educativo considerando la demanda futura?</p><p>Demanda educativa estimada para las 15 comunas de CABA en 2025, 2030 y 2040.</p><details><summary>Conocer la aplicación</summary><p class="destinatarios">
         Instituciones educativas, inversores y organismos públicos.
-      </p>
-
-      <h3>¿Qué problema se busca resolver?</h3>
-
-      <p>
+      </p><h3>¿Qué problema se busca resolver?</h3><p>
         ¿Dónde conviene abrir un nuevo establecimiento educativo?
         ¿En qué zonas habrá más o menos alumnos en los próximos años?
         ¿Dónde existen oportunidades de crecimiento?
-      </p>
-
-      <h3>¿Qué aporta la demografía?</h3>
-
-      <p>
+      </p><h3>¿Qué aporta la demografía?</h3><p>
         La caída de la natalidad no afecta por igual a todos
         los barrios. Mientras algunas zonas pierden población
         en edad escolar, otras pueden mantenerla o incluso
         aumentarla. Anticipar estos cambios permite evitar
         inversiones en lugares donde la demanda podría disminuir.
-      </p>
-
-      <h3>Solución desarrollada</h3>
-
-      <p>
+      </p><h3>Solución desarrollada</h3><p>
         Visor interactivo que permite comparar la cantidad
         estimada de alumnos y las necesidades de establecimientos
         educativos públicos y privados en las 15 comunas de CABA
         para 2025, 2030 y 2040.
-      </p>
-
-      <h3>¿Qué decisiones facilita?</h3>
-
-      <ul>
-
-        <li>Identificar zonas con mayor potencial de crecimiento.</li>
-
-        <li>Evaluar dónde abrir nuevos establecimientos.</li>
-
-        <li>Anticipar posibles pérdidas de matrícula.</li>
-
-        <li>Planificar inversiones con menor incertidumbre.</li>
-
-      </ul>
-
-      <a class="boton-visor"
-         href="https://drfernandomanzano.github.io/visor-demanda-educativa-caba/"
-         target="_blank"
-         rel="noopener noreferrer">
+      </p><h3>¿Qué decisiones facilita?</h3><ul>
+<li>Identificar zonas con mayor potencial de crecimiento.</li>
+<li>Evaluar dónde abrir nuevos establecimientos.</li>
+<li>Anticipar posibles pérdidas de matrícula.</li>
+<li>Planificar inversiones con menor incertidumbre.</li>
+</ul></details><a class="boton-visor" href="https://drfernandomanzano.github.io/visor-demanda-educativa-caba/" rel="noopener noreferrer" target="_blank">
         Explorar mapa interactivo ↗
-      </a>
-
-    </article>
-
-    <!-- FIN CASO 1 -->
-
-
-    <!-- INICIO CASO 2 -->
-
-    <article class="caso">
-
-      <h2>02. Segmentación territorial de los mercados de consumo</h2>
-
-      <p class="destinatarios">
+      </a></div></article>
+<!-- FIN CASO 1 -->
+<!-- INICIO CASO 2 -->
+<article class="caso" data-sector="consumo"><img alt="Captura del visor: 02. Segmentación territorial de los mercados de consumo" class="caso-imagen" loading="lazy" src="visor-consumo.webp"/><div class="caso-cuerpo"><div class="categoria">Comercio y consumo</div><h2>02. Segmentación territorial de los mercados de consumo</h2><p class="pregunta">¿Dónde se concentran los hogares con mayor afinidad con nuestra oferta?</p><p>Distribución territorial de seis tipos de hogares y su evolución entre 2010 y 2030.</p><details><summary>Conocer la aplicación</summary><p class="destinatarios">
         Cadenas comerciales, franquicias, desarrolladores inmobiliarios
         y empresas de servicios.
-      </p>
-
-      <h3>¿Qué problema se busca resolver?</h3>
-
-      <p>
+      </p><h3>¿Qué problema se busca resolver?</h3><p>
         ¿Dónde se concentran los hogares con mayor afinidad
         con los productos o servicios de una empresa?
         ¿En qué zonas existen oportunidades de crecimiento comercial?
         ¿Cómo adaptar la oferta a las características de cada mercado?
-      </p>
-
-      <h3>¿Qué aporta la demografía?</h3>
-
-      <p>
+      </p><h3>¿Qué aporta la demografía?</h3><p>
         La composición de los hogares condiciona sus necesidades
         de vivienda, consumo y servicios. Dos territorios con igual
         cantidad de habitantes pueden representar mercados muy
         diferentes. Conocer estas diferencias y anticipar su
         evolución permite orientar mejor las decisiones comerciales.
-      </p>
-
-      <h3>Solución desarrollada</h3>
-
-      <p>
+      </p><h3>Solución desarrollada</h3><p>
         Visor interactivo que permite identificar la concentración
         territorial de seis tipos de hogares en la Ciudad de
         Buenos Aires y explorar sus transformaciones entre
         2010 y 2030 mediante escalas comparables.
         La información se presenta a nivel de fracción censal,
         permitiendo identificar diferencias dentro de cada comuna.
-      </p>
-
-      <h3>¿Qué decisiones facilita?</h3>
-
-      <ul>
-
-        <li>Identificar zonas con mayor afinidad con los productos
+      </p><h3>¿Qué decisiones facilita?</h3><ul>
+<li>Identificar zonas con mayor afinidad con los productos
             o servicios de una empresa.</li>
-
-        <li>Segmentar territorialmente los mercados de consumo.</li>
-
-        <li>Adaptar la oferta comercial al perfil de los hogares.</li>
-
-        <li>Identificar zonas para evaluar nuevas aperturas.</li>
-
-        <li>Focalizar las campañas publicitarias.</li>
-
-        <li>Anticipar cambios en los mercados de consumo.</li>
-
-      </ul>
-
-      <a class="boton-visor"
-         href="https://drfernandomanzano.github.io/visor-hogares-caba/"
-         target="_blank"
-         rel="noopener noreferrer">
+<li>Segmentar territorialmente los mercados de consumo.</li>
+<li>Adaptar la oferta comercial al perfil de los hogares.</li>
+<li>Identificar zonas para evaluar nuevas aperturas.</li>
+<li>Focalizar las campañas publicitarias.</li>
+<li>Anticipar cambios en los mercados de consumo.</li>
+</ul></details><a class="boton-visor" href="https://drfernandomanzano.github.io/visor-hogares-caba/" rel="noopener noreferrer" target="_blank">
         Explorar mapa interactivo ↗
-      </a>
-
-    </article>
-
-    <!-- FIN CASO 2 -->
-
-
-    <!-- INICIO CASO 3 -->
-
-    <article class="caso">
-
-      <h2>03. Identificación de oportunidades en el mercado inmobiliario</h2>
-
-      <p class="destinatarios">
+      </a></div></article>
+<!-- FIN CASO 2 -->
+<!-- INICIO CASO 3 -->
+<article class="caso" data-sector="inmobiliario"><img alt="Captura del visor: 03. Identificación de oportunidades en el mercado inmobiliario" class="caso-imagen" loading="lazy" src="visor-alquiler.webp"/><div class="caso-cuerpo"><div class="categoria">Mercado inmobiliario</div><h2>03. Identificación de oportunidades en el mercado inmobiliario</h2><p class="pregunta">¿En qué zonas podría crecer el mercado de alquileres?</p><p>Evolución estimada y proyectada de los hogares inquilinos hasta 2040.</p><details><summary>Conocer la aplicación</summary><p class="destinatarios">
         Desarrolladores inmobiliarios, constructoras e inversores.
-      </p>
-
-      <h3>¿Qué problema se busca resolver?</h3>
-
-      <p>
+      </p><h3>¿Qué problema se busca resolver?</h3><p>
         ¿En qué zonas conviene evaluar inversiones inmobiliarias
         destinadas al alquiler? ¿Dónde existen mercados consolidados
         y dónde podrían surgir nuevas oportunidades de crecimiento
         a mediano y largo plazo?
-      </p>
-
-      <h3>¿Qué aporta la demografía?</h3>
-
-      <p>
+      </p><h3>¿Qué aporta la demografía?</h3><p>
         Los cambios en la estructura por edades, la composición
         de los hogares y las modalidades de convivencia transforman
         las necesidades habitacionales. Una zona que actualmente
@@ -563,77 +457,39 @@ footer {
         Anticipar estas transformaciones permite orientar las
         inversiones considerando no solo el mercado actual,
         sino también su evolución futura.
-      </p>
-
-      <h3>Solución desarrollada</h3>
-
-      <p>
+      </p><h3>Solución desarrollada</h3><p>
         Visor interactivo que permite comparar la proporción
         estimada y proyectada de hogares inquilinos en las 15
         comunas de la Ciudad de Buenos Aires para 2025, 2030
         y 2040. La herramienta permite distinguir mercados
         consolidados y zonas donde se proyecta un mayor aumento
         de la participación del alquiler a mediano y largo plazo.
-      </p>
-
-      <h3>¿Qué decisiones facilita?</h3>
-
-      <ul>
-
-        <li>Identificar mercados inmobiliarios consolidados.</li>
-
-        <li>Detectar zonas con potencial de crecimiento
+      </p><h3>¿Qué decisiones facilita?</h3><ul>
+<li>Identificar mercados inmobiliarios consolidados.</li>
+<li>Detectar zonas con potencial de crecimiento
             del mercado de alquileres.</li>
-
-        <li>Priorizar zonas para la búsqueda de terrenos
+<li>Priorizar zonas para la búsqueda de terrenos
             e inmuebles.</li>
-
-        <li>Orientar proyectos residenciales destinados
+<li>Orientar proyectos residenciales destinados
             al alquiler.</li>
-
-        <li>Incorporar las tendencias demográficas
+<li>Incorporar las tendencias demográficas
             a los estudios de factibilidad inmobiliaria.</li>
-
-        <li>Planificar inversiones a mediano y largo plazo
+<li>Planificar inversiones a mediano y largo plazo
             con menor incertidumbre.</li>
-
-      </ul>
-
-      <a class="boton-visor"
-         href="https://drfernandomanzano.github.io/visor-inquilinos-caba/"
-         target="_blank"
-         rel="noopener noreferrer">
+</ul></details><a class="boton-visor" href="https://drfernandomanzano.github.io/visor-inquilinos-caba/" rel="noopener noreferrer" target="_blank">
         Explorar mapa interactivo ↗
-      </a>
-
-    </article>
-
-    <!-- FIN CASO 3 -->
-
-
-    <!-- INICIO CASO 4 -->
-
-    <article class="caso">
-
-      <h2>04. ¿Dónde y para quién desarrollar viviendas destinadas al alquiler?</h2>
-
-      <p class="destinatarios">
+      </a></div></article>
+<!-- FIN CASO 3 -->
+<!-- INICIO CASO 4 -->
+<article class="caso" data-sector="inmobiliario"><div class="caso-imagen sin-captura"><span>Mercado inmobiliario</span><strong>¿Dónde y para quién desarrollar viviendas destinadas al alquiler?</strong><small>Visor interactivo disponible</small></div><div class="caso-cuerpo"><div class="categoria">Mercado inmobiliario</div><h2>04. ¿Dónde y para quién desarrollar viviendas destinadas al alquiler?</h2><p class="pregunta">¿Qué segmentos presentan mayor propensión a alquilar?</p><p>Perfil de quienes viven solos y alquilan, según edad, sexo y comuna.</p><details><summary>Conocer la aplicación</summary><p class="destinatarios">
         Desarrolladores inmobiliarios, administradores de propiedades
         e inversores.
-      </p>
-
-      <h3>¿Qué problema se busca resolver?</h3>
-
-      <p>
+      </p><h3>¿Qué problema se busca resolver?</h3><p>
         ¿Qué segmentos de población presentan mayor propensión
         a alquilar? ¿En qué zonas se encuentran?
         ¿Qué características deberían tener las viviendas
         destinadas a esos mercados?
-      </p>
-
-      <h3>¿Qué aporta la demografía?</h3>
-
-      <p>
+      </p><h3>¿Qué aporta la demografía?</h3><p>
         Las necesidades habitacionales cambian a lo largo
         del ciclo de vida. En la Ciudad de Buenos Aires,
         aproximadamente dos de cada tres jóvenes que viven
@@ -642,222 +498,114 @@ footer {
         identificar distintos segmentos del mercado residencial
         y orientar los proyectos inmobiliarios según las
         características de sus potenciales destinatarios.
-      </p>
-
-      <h3>Solución desarrollada</h3>
-
-      <p>
+      </p><h3>Solución desarrollada</h3><p>
         Visor interactivo que permite comparar la proporción
         de personas que alquilan entre quienes viven solos,
         según tres grupos de edad, sexo y comuna de residencia.
         La herramienta permite identificar tanto las diferencias
         entre generaciones como las particularidades territoriales
         de cada segmento del mercado residencial.
-      </p>
-
-      <h3>¿Qué decisiones facilita?</h3>
-
-      <ul>
-
-        <li>Identificar segmentos de potenciales inquilinos.</li>
-
-        <li>Priorizar zonas para evaluar nuevos desarrollos
+      </p><h3>¿Qué decisiones facilita?</h3><ul>
+<li>Identificar segmentos de potenciales inquilinos.</li>
+<li>Priorizar zonas para evaluar nuevos desarrollos
             inmobiliarios.</li>
-
-        <li>Orientar el diseño, tamaño y características
+<li>Orientar el diseño, tamaño y características
             de las viviendas.</li>
-
-        <li>Evaluar la adecuación de los servicios y amenities
+<li>Evaluar la adecuación de los servicios y amenities
             al perfil de los potenciales residentes.</li>
-
-        <li>Focalizar las estrategias de comercialización
+<li>Focalizar las estrategias de comercialización
             de los inmuebles.</li>
-
-        <li>Incorporar el perfil demográfico de la demanda
+<li>Incorporar el perfil demográfico de la demanda
             a los estudios de factibilidad inmobiliaria.</li>
-
-      </ul>
-
-      <a class="boton-visor"
-         href="https://drfernandomanzano.github.io/visor-alquiler-unipersonales-caba/"
-         target="_blank"
-         rel="noopener noreferrer">
+</ul></details><a class="boton-visor" href="https://drfernandomanzano.github.io/visor-alquiler-unipersonales-caba/" rel="noopener noreferrer" target="_blank">
         Explorar mapa interactivo ↗
-      </a>
-
-    </article>
-
-    <!-- FIN CASO 4 -->
-
-
-    <!-- INICIO CASO 5 -->
-
-    <article class="caso">
-
-      <h2>05. Oportunidades vinculadas a la economía plateada</h2>
-
-      <p class="destinatarios">
+      </a></div></article>
+<!-- FIN CASO 4 -->
+<!-- INICIO CASO 5 -->
+<article class="caso" data-sector="salud"><img alt="Captura del visor: 05. Oportunidades vinculadas a la economía plateada" class="caso-imagen" loading="lazy" src="visor-economia-plateada.webp"/><div class="caso-cuerpo"><div class="categoria">Economía plateada y salud</div><h2>05. Oportunidades vinculadas a la economía plateada</h2><p class="pregunta">¿Dónde desarrollar productos y servicios para personas mayores?</p><p>Seis indicadores de envejecimiento en 356 fracciones censales de CABA.</p><details><summary>Conocer la aplicación</summary><p class="destinatarios">
         Empresas de salud, residencias, servicios asistenciales,
         desarrolladores inmobiliarios y empresas de productos
         y servicios destinados a personas mayores.
-      </p>
-
-      <h3>¿Qué problema se busca resolver?</h3>
-
-      <p>
+      </p><h3>¿Qué problema se busca resolver?</h3><p>
         ¿Dónde se concentran los diferentes perfiles de adultos
         mayores? ¿En qué zonas existen oportunidades para
         desarrollar productos y servicios destinados a esta
         población? ¿Cómo adaptar la oferta a sus necesidades?
-      </p>
-
-      <h3>¿Qué aporta la demografía?</h3>
-
-      <p>
+      </p><h3>¿Qué aporta la demografía?</h3><p>
         El envejecimiento no afecta por igual a todos los
         territorios. Las necesidades de consumo, vivienda,
         recreación, salud y cuidados varían según la edad
         y las características de la población mayor.
         Identificar estas diferencias permite orientar
         las estrategias comerciales y de inversión.
-      </p>
-
-      <h3>Solución desarrollada</h3>
-
-      <p>
+      </p><h3>Solución desarrollada</h3><p>
         Visor interactivo que permite comparar seis indicadores
         demográficos en las 356 fracciones censales de la
         Ciudad de Buenos Aires, identificando diferentes
         perfiles territoriales de envejecimiento y posibles
         segmentos de mercado.
-      </p>
-
-      <h3>¿Qué decisiones facilita?</h3>
-
-      <ul>
-
-        <li>Identificar mercados potenciales vinculados
+      </p><h3>¿Qué decisiones facilita?</h3><ul>
+<li>Identificar mercados potenciales vinculados
             a la economía plateada.</li>
-
-        <li>Adaptar productos y servicios a los diferentes
+<li>Adaptar productos y servicios a los diferentes
             perfiles de adultos mayores.</li>
-
-        <li>Priorizar zonas para evaluar nuevas aperturas.</li>
-
-        <li>Orientar proyectos inmobiliarios destinados
+<li>Priorizar zonas para evaluar nuevas aperturas.</li>
+<li>Orientar proyectos inmobiliarios destinados
             a personas mayores.</li>
-
-        <li>Focalizar estrategias comerciales y publicitarias.</li>
-
-        <li>Identificar zonas para realizar estudios específicos
+<li>Focalizar estrategias comerciales y publicitarias.</li>
+<li>Identificar zonas para realizar estudios específicos
             de demanda de servicios sanitarios y asistenciales.</li>
-
-      </ul>
-
-      <a class="boton-visor"
-         href="https://drfernandomanzano.github.io/AN-LISIS-ESPACIAL-DEL-ENVEJECIMIENTO/"
-         target="_blank"
-         rel="noopener noreferrer">
+</ul></details><a class="boton-visor" href="https://drfernandomanzano.github.io/AN-LISIS-ESPACIAL-DEL-ENVEJECIMIENTO/" rel="noopener noreferrer" target="_blank">
         Explorar mapa interactivo ↗
-      </a>
-
-    </article>
-
-    <!-- FIN CASO 5 -->
-
-
-    <!-- INICIO CASO 6 -->
-
-    <article class="caso">
-
-      <h2>06. Longevidad avanzada y oportunidades de inversión en servicios especializados</h2>
-
-      <p class="destinatarios">
+      </a></div></article>
+<!-- FIN CASO 5 -->
+<!-- INICIO CASO 6 -->
+<article class="caso" data-sector="salud"><div class="caso-imagen sin-captura"><span>Economía plateada y salud</span><strong>Longevidad avanzada y oportunidades de inversión en servicios especializados</strong><small>Visor interactivo disponible</small></div><div class="caso-cuerpo"><div class="categoria">Economía plateada y salud</div><h2>06. Longevidad avanzada y oportunidades de inversión en servicios especializados</h2><p class="pregunta">¿Dónde evaluar inversiones en servicios especializados de cuidados?</p><p>Escenarios ilustrativos de población centenaria para 2025–2035, no proyecciones demográficas.</p><details><summary>Conocer la aplicación</summary><p class="destinatarios">
         Instituciones sanitarias, empresas de cuidados,
         residencias geriátricas, desarrolladores inmobiliarios
         y organismos públicos.
-      </p>
-
-      <h3>¿Qué problema se busca resolver?</h3>
-
-      <p>
+      </p><h3>¿Qué problema se busca resolver?</h3><p>
         ¿En qué zonas conviene evaluar inversiones en servicios
         especializados para personas de edades muy avanzadas?
-      </p>
-
-      <h3>¿Qué aporta la demografía?</h3>
-
-      <p>
+      </p><h3>¿Qué aporta la demografía?</h3><p>
         La longevidad avanzada presenta diferencias territoriales
         que permiten orientar estudios específicos sobre las
         necesidades de cuidados, asistencia sanitaria
         y vivienda adaptada.
-      </p>
-
-      <h3>Solución desarrollada</h3>
-
-      <p>
+      </p><h3>Solución desarrollada</h3><p>
         Visor interactivo que compara cuatro indicadores de
         población centenaria por comuna de la Ciudad de Buenos Aires,
         mediante escenarios ilustrativos 2025–2035 basados en datos
         censales históricos, no en proyecciones demográficas.
-      </p>
-
-      <h3>¿Qué decisiones facilita?</h3>
-
-      <ul>
-
-        <li>Priorizar zonas para estudiar la demanda de residencias
+      </p><h3>¿Qué decisiones facilita?</h3><ul>
+<li>Priorizar zonas para estudiar la demanda de residencias
             geriátricas y asistencia domiciliaria.</li>
-
-        <li>Orientar estudios de mercado de servicios de enfermería
+<li>Orientar estudios de mercado de servicios de enfermería
             y rehabilitación.</li>
-
-        <li>Identificar territorios para evaluar la oferta de
+<li>Identificar territorios para evaluar la oferta de
             equipamiento ortopédico y viviendas adaptadas.</li>
-
-      </ul>
-
-      <a class="boton-visor"
-         href="https://drfernandomanzano.github.io/visor-longevidad-caba/"
-         target="_blank"
-         rel="noopener noreferrer">
+</ul></details><a class="boton-visor" href="https://drfernandomanzano.github.io/visor-longevidad-caba/" rel="noopener noreferrer" target="_blank">
         Explorar mapa interactivo ↗
-      </a>
-
-    </article>
-
-    <!-- FIN CASO 6 -->
-
-
-    <!-- AQUI SE INCORPORARAN LOS PROXIMOS CASOS -->
-
-  </section>
-
+      </a></div></article>
+<!-- FIN CASO 6 -->
+<!-- AQUI SE INCORPORARAN LOS PROXIMOS CASOS -->
+</section>
 </div>
-
-</main>
-
+<section class="cierre"><div class="contenedor"><h2>Cada problema requiere una solución específica</h2><p>Estos casos ilustran algunas de las posibilidades de aplicación de nuestro conocimiento. Desarrollamos investigaciones adaptadas a las necesidades de cada empresa o institución.</p></div></section><section class="contacto"><div class="contenedor"><h2>¿Qué podemos analizar para tu organización?</h2><a class="boton-visor" href="demo.html">Solicitar demo</a></div></section></main>
 <!-- PIE DE PAGINA -->
-
 <footer>
-
-  <div class="contenedor">
-
-    <strong>Visión Demográfica</strong>
+<div class="contenedor">
+<strong>Visión Demográfica</strong>
 
     · Ciencia y conocimiento aplicado
 
-    <br>
+    <br/>
 
     © 2026 Fernando Ariel Manzano
 
   </div>
-
 </footer>
-
 <!-- BOTON FLOTANTE DE WHATSAPP -->
-
 <style>
 .whatsapp-flotante {
   position: fixed;
@@ -896,21 +644,11 @@ footer {
   }
 }
 </style>
-
-<a class="whatsapp-flotante"
-   href="https://wa.me/5491168064971?text=Hola%2C%20quisiera%20recibir%20m%C3%A1s%20informaci%C3%B3n%20sobre%20Visi%C3%B3n%20Demogr%C3%A1fica."
-   target="_blank"
-   rel="noopener noreferrer"
-   aria-label="Contactar por WhatsApp"
-   title="Contactar por WhatsApp">
-
-  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-    <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.447-.52.149-.174.198-.298.298-.497.099-.198.05-.372-.025-.521-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.372-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.095 3.2 5.076 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347M12.05 21.785h-.004a9.87 9.87 0 0 1-5.031-1.377l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.883-9.885 9.883m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413"/>
-  </svg>
-
+<a aria-label="Contactar por WhatsApp" class="whatsapp-flotante" href="https://wa.me/5491168064971?text=Hola%2C%20quisiera%20recibir%20m%C3%A1s%20informaci%C3%B3n%20sobre%20Visi%C3%B3n%20Demogr%C3%A1fica." rel="noopener noreferrer" target="_blank" title="Contactar por WhatsApp">
+<svg aria-hidden="true" fill="currentColor" viewbox="0 0 24 24">
+<path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.447-.52.149-.174.198-.298.298-.497.099-.198.05-.372-.025-.521-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.372-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.095 3.2 5.076 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347M12.05 21.785h-.004a9.87 9.87 0 0 1-5.031-1.377l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.883-9.885 9.883m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413"></path>
+</svg>
 </a>
-
 <!-- FIN BOTON FLOTANTE DE WHATSAPP -->
-
-</body>
+<script>document.querySelectorAll('[data-filtro]').forEach(function(b){b.addEventListener('click',function(){var f=b.dataset.filtro;document.querySelectorAll('[data-filtro]').forEach(function(x){x.setAttribute('aria-pressed',String(x===b));});document.querySelectorAll('.caso').forEach(function(a){a.hidden=f!=='todos'&&a.dataset.sector!==f;});});});</script></body>
 </html>
