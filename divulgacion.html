@@ -1,4 +1,3 @@
-
 <!doctype html>
 <html lang="es">
 
@@ -293,6 +292,22 @@ a:focus-visible {
   .principal .demo-nav { margin-left: 0; }
 }
 
+
+/* NUEVA PRESENTACION DE MEDIOS */
+.contenido {max-width:1200px;}
+.medios-marcas {display:flex; flex-wrap:wrap; gap:12px; margin:0 0 38px;}
+.medios-marcas span {border:1px solid #dce3e8; border-radius:6px; padding:12px 20px; font-weight:bold; background:#f4f8fa; color:#112c43;}
+.destacadas {display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:22px; margin:0 0 42px;}
+.nota {border:1px solid #dce3e8; border-radius:8px; overflow:hidden; display:flex; flex-direction:column; background:white;}
+.nota-medio {background:#eaf2f6; color:#17658a; padding:24px 20px; font-size:25px; font-weight:bold;}
+.nota h3 {font-size:19px; line-height:1.4; margin:20px 20px 24px;}
+.nota-enlace,.nota-pendiente {margin:auto 20px 20px; font-size:14px; font-weight:bold;}
+.nota-pendiente {color:#617383;}
+.medios-intro {color:#526478; margin:-10px 0 24px;}
+.medios-lista li {padding:15px 8px;}
+@media(max-width:850px){.destacadas{grid-template-columns:repeat(2,minmax(0,1fr));}}
+@media(max-width:600px){.destacadas{grid-template-columns:1fr;}.medios-marcas span{padding:9px 12px;font-size:13px;}}
+
 </style>
 
 </head>
@@ -361,13 +376,25 @@ a:focus-visible {
     ← Volver al inicio
   </a>
 
-  <section aria-labelledby="titulo-publicaciones">
+  <section aria-labelledby="medios-presencia">
+<h2 id="medios-presencia">Presencia en medios e instituciones</h2>
+<p class="medios-intro">Aportes desde la investigación científica al debate público y a la comprensión de los cambios económicos, demográficos y sociales.</p>
+</section>
+<section aria-labelledby="destacadas-titulo">
+<h2 id="destacadas-titulo">Publicaciones destacadas</h2>
+<div class="destacadas"><article class="nota"><div class="nota-medio">Clarín</div><h3>Cómo ganar dinero después de jubilarte: 4 ideas para aprovechar tu tiempo y sumar ingresos</h3><span class="nota-pendiente">Referencia en prensa</span></article>
+<article class="nota"><div class="nota-medio">Infobae</div><h3>No todos los barrios envejecen igual: el análisis poblacional que cambia la forma de ver la Ciudad de Buenos Aires</h3><a class="nota-enlace" href="https://www.infobae.com/tendencias/2026/05/20/no-todos-los-barrios-envejecen-igual-el-analisis-poblacional-que-cambia-la-forma-de-ver-la-ciudad-de-buenos-aires/" target="_blank" rel="noopener noreferrer">Leer publicación ↗</a></article>
+<article class="nota"><div class="nota-medio">Asociación Educar</div><h3>Cuando los datos fallan: por qué la inteligencia artificial toma malas decisiones</h3><a class="nota-enlace" href="https://asociacioneducar.com/cuando-los-datos-fallan-por-que-la-inteligencia-artificial-toma-malas-decisiones/" target="_blank" rel="noopener noreferrer">Leer publicación ↗</a></article></div>
+</section>
+
+<section aria-labelledby="titulo-publicaciones">
 
     <h2 id="titulo-publicaciones">
-      Publicaciones y participación en medios
+      Todas las publicaciones y entrevistas
     </h2>
 
-    <ol class="medios-lista">
+    <p class="medios-intro">Consultá las publicaciones originales y entrevistas cuando se encuentre disponible el enlace.</p>
+<ol class="medios-lista">
 
       <li><strong><a href="https://asociacioneducar.com/cuando-los-datos-fallan-por-que-la-inteligencia-artificial-toma-malas-decisiones/" target="_blank" rel="noopener noreferrer">Cuando los datos fallan: por qué la inteligencia artificial toma malas decisiones</a></strong> — <em>Asociación Educar</em>.</li>
 
