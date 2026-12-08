@@ -319,9 +319,6 @@ footer {
 .hero-etiqueta {color:#83c9e7}
 .titulo-casos {font-size:30px;margin:0 0 10px;line-height:1.25}
 .aviso {color:#526478;font-size:14px;max-width:950px;margin:0 0 24px}
-.filtros {display:flex;flex-wrap:wrap;gap:10px;margin-bottom:28px}
-.filtros button {font:inherit;font-size:14px;cursor:pointer;border:1px solid #b9c9d3;background:white;color:#112c43;border-radius:5px;padding:9px 14px}
-.filtros button[aria-pressed=true] {background:#112c43;color:white;border-color:#112c43}
 button:focus-visible,summary:focus-visible {outline:2px solid #48a7ce;outline-offset:3px}
 .casos-aplicacion {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;align-items:start}
 .caso {padding:0;margin:0;border:1px solid #dce4ed;background:white;overflow:hidden;border-radius:8px}
@@ -378,9 +375,9 @@ button:focus-visible,summary:focus-visible {outline:2px solid #48a7ce;outline-of
 <!-- CONTENIDO PRINCIPAL -->
 <div class="contenedor contenido">
 
-<h2 class="titulo-casos">Explorá nuestras aplicaciones</h2><p class="aviso">Los mapas y visores presentados tienen fines ilustrativos. Por razones de confidencialidad, no se exponen los estudios específicos realizados para nuestros clientes.</p><div aria-label="Filtrar por sector" class="filtros" role="group"><button aria-pressed="true" data-filtro="todos" type="button">Todos</button><button aria-pressed="false" data-filtro="educacion" type="button">Educación</button><button aria-pressed="false" data-filtro="consumo" type="button">Comercio y consumo</button><button aria-pressed="false" data-filtro="inmobiliario" type="button">Mercado inmobiliario</button><button aria-pressed="false" data-filtro="salud" type="button">Economía plateada y salud</button></div><section aria-label="Casos de aplicación desarrollados" class="casos-aplicacion">
+<h2 class="titulo-casos">Explorá nuestras aplicaciones</h2><p class="aviso">Los mapas y visores presentados tienen fines ilustrativos. Por razones de confidencialidad, no se exponen los estudios específicos realizados para nuestros clientes.</p><section aria-label="Casos de aplicación desarrollados" class="casos-aplicacion">
 <!-- INICIO CASO 1 -->
-<article class="caso" data-sector="educacion"><img alt="Captura del visor: 01. Planificación de la oferta educativa" class="caso-imagen" loading="lazy" src="visor-educacion.webp"/><div class="caso-cuerpo"><div class="categoria">Educación</div><h2>01. Planificación de la oferta educativa</h2><p class="pregunta">¿Dónde abrir un establecimiento educativo considerando la demanda futura?</p><p>Demanda educativa estimada para las 15 comunas de CABA en 2025, 2030 y 2040.</p><details><summary>Conocer la aplicación</summary><p class="destinatarios">
+<article class="caso"><img alt="Captura del visor: 01. Planificación de la oferta educativa" class="caso-imagen" loading="lazy" src="visor-educacion.webp"/><div class="caso-cuerpo"><div class="categoria">Educación</div><h2>01. Planificación de la oferta educativa</h2><p class="pregunta">¿Dónde abrir un establecimiento educativo considerando la demanda futura?</p><p>Demanda educativa estimada para las 15 comunas de CABA en 2025, 2030 y 2040.</p><details><summary>Conocer la aplicación</summary><p class="destinatarios">
         Instituciones educativas, inversores y organismos públicos.
       </p><h3>¿Qué problema se busca resolver?</h3><p>
         ¿Dónde conviene abrir un nuevo establecimiento educativo?
@@ -407,7 +404,7 @@ button:focus-visible,summary:focus-visible {outline:2px solid #48a7ce;outline-of
       </a></div></article>
 <!-- FIN CASO 1 -->
 <!-- INICIO CASO 2 -->
-<article class="caso" data-sector="consumo"><img alt="Captura del visor: 02. Segmentación territorial de los mercados de consumo" class="caso-imagen" loading="lazy" src="visor-consumo.webp"/><div class="caso-cuerpo"><div class="categoria">Comercio y consumo</div><h2>02. Segmentación territorial de los mercados de consumo</h2><p class="pregunta">¿Dónde se concentran los hogares con mayor afinidad con nuestra oferta?</p><p>Distribución territorial de seis tipos de hogares y su evolución entre 2010 y 2030.</p><details><summary>Conocer la aplicación</summary><p class="destinatarios">
+<article class="caso"><img alt="Captura del visor: 02. Segmentación territorial de los mercados de consumo" class="caso-imagen" loading="lazy" src="visor-consumo.webp"/><div class="caso-cuerpo"><div class="categoria">Comercio y consumo</div><h2>02. Segmentación territorial de los mercados de consumo</h2><p class="pregunta">¿Dónde se concentran los hogares con mayor afinidad con nuestra oferta?</p><p>Distribución territorial de seis tipos de hogares y su evolución entre 2010 y 2030.</p><details><summary>Conocer la aplicación</summary><p class="destinatarios">
         Cadenas comerciales, franquicias, desarrolladores inmobiliarios
         y empresas de servicios.
       </p><h3>¿Qué problema se busca resolver?</h3><p>
@@ -441,7 +438,7 @@ button:focus-visible,summary:focus-visible {outline:2px solid #48a7ce;outline-of
       </a></div></article>
 <!-- FIN CASO 2 -->
 <!-- INICIO CASO 3 -->
-<article class="caso" data-sector="inmobiliario"><img alt="Captura del visor: 03. Identificación de oportunidades en el mercado inmobiliario" class="caso-imagen" loading="lazy" src="visor-alquiler.webp"/><div class="caso-cuerpo"><div class="categoria">Mercado inmobiliario</div><h2>03. Identificación de oportunidades en el mercado inmobiliario</h2><p class="pregunta">¿En qué zonas podría crecer el mercado de alquileres?</p><p>Evolución estimada y proyectada de los hogares inquilinos hasta 2040.</p><details><summary>Conocer la aplicación</summary><p class="destinatarios">
+<article class="caso"><img alt="Captura del visor: 03. Identificación de oportunidades en el mercado inmobiliario" class="caso-imagen" loading="lazy" src="visor-alquiler.webp"/><div class="caso-cuerpo"><div class="categoria">Mercado inmobiliario</div><h2>03. Identificación de oportunidades en el mercado inmobiliario</h2><p class="pregunta">¿En qué zonas podría crecer el mercado de alquileres?</p><p>Evolución estimada y proyectada de los hogares inquilinos hasta 2040.</p><details><summary>Conocer la aplicación</summary><p class="destinatarios">
         Desarrolladores inmobiliarios, constructoras e inversores.
       </p><h3>¿Qué problema se busca resolver?</h3><p>
         ¿En qué zonas conviene evaluar inversiones inmobiliarias
@@ -481,7 +478,7 @@ button:focus-visible,summary:focus-visible {outline:2px solid #48a7ce;outline-of
       </a></div></article>
 <!-- FIN CASO 3 -->
 <!-- INICIO CASO 4 -->
-<article class="caso" data-sector="inmobiliario"><div class="caso-imagen sin-captura"><span>Mercado inmobiliario</span><strong>¿Dónde y para quién desarrollar viviendas destinadas al alquiler?</strong><small>Visor interactivo disponible</small></div><div class="caso-cuerpo"><div class="categoria">Mercado inmobiliario</div><h2>04. ¿Dónde y para quién desarrollar viviendas destinadas al alquiler?</h2><p class="pregunta">¿Qué segmentos presentan mayor propensión a alquilar?</p><p>Perfil de quienes viven solos y alquilan, según edad, sexo y comuna.</p><details><summary>Conocer la aplicación</summary><p class="destinatarios">
+<article class="caso"><div class="caso-imagen sin-captura"><span>Mercado inmobiliario</span><strong>¿Dónde y para quién desarrollar viviendas destinadas al alquiler?</strong><small>Visor interactivo disponible</small></div><div class="caso-cuerpo"><div class="categoria">Mercado inmobiliario</div><h2>04. ¿Dónde y para quién desarrollar viviendas destinadas al alquiler?</h2><p class="pregunta">¿Qué segmentos presentan mayor propensión a alquilar?</p><p>Perfil de quienes viven solos y alquilan, según edad, sexo y comuna.</p><details><summary>Conocer la aplicación</summary><p class="destinatarios">
         Desarrolladores inmobiliarios, administradores de propiedades
         e inversores.
       </p><h3>¿Qué problema se busca resolver?</h3><p>
@@ -522,7 +519,7 @@ button:focus-visible,summary:focus-visible {outline:2px solid #48a7ce;outline-of
       </a></div></article>
 <!-- FIN CASO 4 -->
 <!-- INICIO CASO 5 -->
-<article class="caso" data-sector="salud"><img alt="Captura del visor: 05. Oportunidades vinculadas a la economía plateada" class="caso-imagen" loading="lazy" src="visor-economia-plateada.webp"/><div class="caso-cuerpo"><div class="categoria">Economía plateada y salud</div><h2>05. Oportunidades vinculadas a la economía plateada</h2><p class="pregunta">¿Dónde desarrollar productos y servicios para personas mayores?</p><p>Seis indicadores de envejecimiento en 356 fracciones censales de CABA.</p><details><summary>Conocer la aplicación</summary><p class="destinatarios">
+<article class="caso"><img alt="Captura del visor: 05. Oportunidades vinculadas a la economía plateada" class="caso-imagen" loading="lazy" src="visor-economia-plateada.webp"/><div class="caso-cuerpo"><div class="categoria">Economía plateada y salud</div><h2>05. Oportunidades vinculadas a la economía plateada</h2><p class="pregunta">¿Dónde desarrollar productos y servicios para personas mayores?</p><p>Seis indicadores de envejecimiento en 356 fracciones censales de CABA.</p><details><summary>Conocer la aplicación</summary><p class="destinatarios">
         Empresas de salud, residencias, servicios asistenciales,
         desarrolladores inmobiliarios y empresas de productos
         y servicios destinados a personas mayores.
@@ -560,7 +557,7 @@ button:focus-visible,summary:focus-visible {outline:2px solid #48a7ce;outline-of
       </a></div></article>
 <!-- FIN CASO 5 -->
 <!-- INICIO CASO 6 -->
-<article class="caso" data-sector="salud"><div class="caso-imagen sin-captura"><span>Economía plateada y salud</span><strong>Longevidad avanzada y oportunidades de inversión en servicios especializados</strong><small>Visor interactivo disponible</small></div><div class="caso-cuerpo"><div class="categoria">Economía plateada y salud</div><h2>06. Longevidad avanzada y oportunidades de inversión en servicios especializados</h2><p class="pregunta">¿Dónde evaluar inversiones en servicios especializados de cuidados?</p><p>Escenarios ilustrativos de población centenaria para 2025–2035, no proyecciones demográficas.</p><details><summary>Conocer la aplicación</summary><p class="destinatarios">
+<article class="caso"><div class="caso-imagen sin-captura"><span>Economía plateada y salud</span><strong>Longevidad avanzada y oportunidades de inversión en servicios especializados</strong><small>Visor interactivo disponible</small></div><div class="caso-cuerpo"><div class="categoria">Economía plateada y salud</div><h2>06. Longevidad avanzada y oportunidades de inversión en servicios especializados</h2><p class="pregunta">¿Dónde evaluar inversiones en servicios especializados de cuidados?</p><p>Escenarios ilustrativos de población centenaria para 2025–2035, no proyecciones demográficas.</p><details><summary>Conocer la aplicación</summary><p class="destinatarios">
         Instituciones sanitarias, empresas de cuidados,
         residencias geriátricas, desarrolladores inmobiliarios
         y organismos públicos.
@@ -650,5 +647,5 @@ button:focus-visible,summary:focus-visible {outline:2px solid #48a7ce;outline-of
 </svg>
 </a>
 <!-- FIN BOTON FLOTANTE DE WHATSAPP -->
-<script>document.querySelectorAll('[data-filtro]').forEach(function(b){b.addEventListener('click',function(){var f=b.dataset.filtro;document.querySelectorAll('[data-filtro]').forEach(function(x){x.setAttribute('aria-pressed',String(x===b));});document.querySelectorAll('.caso').forEach(function(a){a.hidden=f!=='todos'&&a.dataset.sector!==f;});});});</script></body>
+</body>
 </html>
