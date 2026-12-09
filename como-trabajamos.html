@@ -433,6 +433,7 @@ footer {
 }
 
 .indice {border:0; gap:10px; margin-top:24px; padding:0;} .indice a {color:white; border:1px solid #66879b; border-radius:5px; padding:10px 15px;} .indice a:hover {background:#24516a;color:white;} .lista-decisiones {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 36px;margin-top:24px;} .decision,.entregable {padding:20px 0;border-bottom:1px solid #dce5eb;} .decision {display:grid;grid-template-columns:44px 1fr;column-gap:10px;} .decision .numero {grid-row:span 2;font-size:23px;} .decision h3,.entregable h3 {margin-bottom:6px;} .decision p,.entregable p {font-size:15px;color:#435969;margin:0;} .sectores-lista {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 24px;margin-top:24px;align-items:start;} .sector {border-bottom:1px solid #dce5eb;padding:12px 0;} .sector summary {cursor:pointer;font-weight:bold;padding:8px 0;color:var(--azul);} .sector summary::marker {color:#2688b2;} .sector p {padding:10px 0 0 18px;font-size:15px;color:#435969;} .proceso {gap:24px;} .etapa {border:0;border-top:2px solid #48a7ce;border-radius:0;background:transparent;padding:20px 0;} .etapa .numero {border-radius:50%;padding:12px;} .pregunta {margin:24px 0;} .pregunta button {cursor:pointer;background:white;color:var(--azul);border:1px solid #8ba4b7;border-radius:6px;padding:12px 16px;font:inherit;} .pregunta button[aria-pressed=true] {background:var(--azul);color:white;} #respuesta-ejemplo {margin-top:15px;} a:focus-visible,button:focus-visible,summary:focus-visible {outline:3px solid #2688b2;outline-offset:4px;} @media(max-width:700px){.lista-decisiones,.sectores-lista{grid-template-columns:1fr;} .indice a{font-size:13px;} .pregunta button{width:100%;}} @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto;}}
+.adaptacion-investigacion{margin-top:36px;padding-top:24px;border-top:1px solid #dce5eb;}
 </style>
 </head>
 <body>
@@ -467,7 +468,7 @@ footer {
 <div class="contenedor">
 <span class="etiqueta">SOLUCIONES ESPECIALIZADAS</span>
 <h2>¿Qué problemas podemos ayudarte a resolver?</h2>
-<p class="introduccion">Estas son algunas de las decisiones que podemos fundamentar mediante investigaciones específicas.</p>
+<p class="introduccion">Estos son algunos de los problemas y decisiones que podemos abordar mediante investigaciones específicas.</p>
 <div class="lista-decisiones">
 <article class="decision">
 <span class="numero">01</span>
@@ -499,6 +500,8 @@ footer {
 <h3>¿Cómo mejorar la planificación y los resultados?</h3>
 <p>Orientar recursos, diseñar intervenciones y evaluar programas a partir de las características y necesidades de la población.</p>
 </article>
+<article class="decision"><span class="numero">07</span><h3>¿Cómo obtener respuestas cuando la información es insuficiente?</h3><p>Integrar fuentes, generar nueva información y desarrollar estimaciones para conocer fenómenos que no pueden medirse directamente.</p></article>
+<article class="decision"><span class="numero">08</span><h3>¿Cómo mejorar nuestros análisis y herramientas actuales?</h3><p>Evaluar y fortalecer investigaciones, indicadores, modelos y metodologías para mejorar la calidad y utilidad de sus resultados.</p></article>
 </div>
 <p class="nota">
       Cada análisis se diseña en función de las decisiones y necesidades específicas de la organización.
@@ -535,7 +538,7 @@ footer {
           Revisamos los antecedentes científicos y el conocimiento
           disponible. Identificamos los factores que pueden explicar
           el problema y seleccionamos las fuentes, variables
-          y métodos más adecuados.
+          y métodos más adecuados. Cuando se requiere generar información propia, diseñamos encuestas, definimos universos y estrategias muestrales.
         </p>
 <div class="resultado">
 <strong>Resultado:</strong> una metodología fundamentada
@@ -547,7 +550,7 @@ footer {
 <h3>Analizamos y validamos</h3>
 <p>
           Evaluamos la calidad de las fuentes, integramos información
-          y desarrollamos indicadores, modelos y escenarios.
+          y desarrollamos indicadores, modelos y escenarios. Analizamos resultados de encuestas cuando corresponde. Si la información es insuficiente, fragmentada o presenta inconsistencias, desarrollamos estrategias metodológicas para construir estimaciones fundamentadas.
           Contrastamos los resultados y examinamos su consistencia,
           alcances y limitaciones.
         </p>
@@ -571,6 +574,13 @@ footer {
         </div>
 </article>
 </div>
+<div class="adaptacion-investigacion">
+<h3>Investigaciones adaptadas a cada necesidad</h3>
+<div class="grilla-3">
+<article class="tarjeta"><h3>Flexibilidad en el alcance</h3><p>Estudios específicos, investigaciones integrales o proyectos desarrollados por etapas.</p></article>
+<article class="tarjeta"><h3>Integración de información</h3><p>Combinación de fuentes externas e información propia de la organización, según las necesidades del proyecto.</p></article>
+<article class="tarjeta"><h3>Diferentes escalas de análisis</h3><p>Desde estudios nacionales y regionales hasta barrios, áreas de influencia y localizaciones específicas.</p></article>
+</div></div>
 </div>
 </section>
 
@@ -580,16 +590,19 @@ footer {
 <h2>¿A quiénes podemos ayudar?</h2>
 <p class="introduccion">Seleccioná un sector para conocer algunas de las aplicaciones posibles de nuestro trabajo.</p>
 <div class="sectores-lista">
-<details class="sector"><summary>Consultoras y agencias especializadas</summary><p>Complementar estudios económicos, de mercado, marketing, comunicación y estrategia con análisis demográficos, económicos, sociales y territoriales. Desarrollar indicadores, proyecciones y metodologías específicas.</p></details>
-<details class="sector"><summary>Comercio, franquicias y mercados digitales</summary><p>Mejorar el desempeño de las sucursales, identificar zonas de expansión y evitar la canibalización de ventas. Analizar segmentos de consumidores, hábitos de consumo, comercio electrónico y demanda futura.</p></details>
+<details class="sector"><summary>Consultoras y agencias especializadas</summary><p>Complementar estudios económicos, de mercado, marketing, comunicación, opinión pública y estrategia con análisis demográficos, económicos, sociales y territoriales. Diseñar encuestas y estrategias muestrales, evaluar representatividad, desarrollar indicadores, proyecciones y metodologías específicas.</p></details>
+<details class="sector"><summary>Comercio, franquicias y mercados digitales</summary><p>Dimensionar mercados potenciales, analizar perfiles de consumidores, hábitos de consumo, comercio electrónico, redes de comercialización y potenciales emprendedores. Evaluar el desempeño de sucursales, identificar zonas de expansión, evitar la canibalización de ventas y anticipar cambios en la demanda.</p></details>
 <details class="sector"><summary>Desarrolladores e inversores inmobiliarios</summary><p>Identificar dónde invertir, qué tipo de viviendas desarrollar y cómo evolucionará la demanda residencial. Evaluar localizaciones, perfiles de hogares y segmentos inmobiliarios.</p></details>
-<details class="sector"><summary>Salud, cuidados y seguros</summary><p>Estimar la demanda actual y futura de servicios sanitarios, necesidades de cobertura y cuidados. Evaluar localizaciones, accesibilidad y planificación de especialidades e infraestructura.</p></details>
-<details class="sector"><summary>Responsabilidad social y sustentabilidad empresarial</summary><p>Realizar diagnósticos sociales y territoriales, identificar necesidades de las comunidades, orientar inversiones sociales, construir líneas de base y evaluar programas e impactos.</p></details>
+<details class="sector"><summary>Salud, industria farmacéutica, cuidados y seguros</summary><p>Analizar perfiles epidemiológicos, mortalidad, envejecimiento y necesidades sanitarias. Estimar mercados potenciales y demanda actual y futura de servicios, evaluar escenarios de intervención, cobertura, cuidados, localizaciones y accesibilidad, y orientar la planificación de especialidades e infraestructura.</p></details>
+<details class="sector"><summary>Responsabilidad social y sustentabilidad empresarial</summary><p>Realizar diagnósticos sociales y territoriales, identificar necesidades de las comunidades, poblaciones prioritarias, actores institucionales y capacidades territoriales. Orientar inversiones sociales, construir líneas de base y diseñar, monitorear y evaluar programas e intervenciones.</p></details>
 <details class="sector"><summary>Fundaciones, ONG y organismos internacionales</summary><p>Identificar poblaciones vulnerables y necesidades insatisfechas, estudiar desigualdades sociales y territoriales, construir indicadores y diseñar, monitorear y evaluar proyectos de desarrollo.</p></details>
 <details class="sector"><summary>Gobiernos y organismos públicos</summary><p>Orientar la planificación urbana y territorial, proyectar la población y la demanda de servicios públicos, priorizar inversiones e infraestructura, focalizar recursos y evaluar políticas públicas.</p></details>
-<details class="sector"><summary>Cámaras y asociaciones empresariales</summary><p>Conocer la evolución de los sectores productivos y sus mercados, identificar oportunidades y desafíos, y construir escenarios para la planificación sectorial.</p></details>
+<details class="sector"><summary>Cámaras y asociaciones empresariales</summary><p>Analizar la evolución de los sectores productivos y sus mercados, identificar oportunidades y desafíos, construir escenarios y generar información estratégica para los asociados. Aportar evidencia para la representación sectorial, la planificación empresarial y el diálogo con organismos públicos.</p></details>
 <details class="sector"><summary>Instituciones educativas</summary><p>Anticipar la demanda educativa, planificar la oferta académica y su distribución territorial, analizar trayectorias, rendimiento y permanencia estudiantil y mejorar la planificación institucional.</p></details>
 <details class="sector"><summary>Centros de estudios económicos y sociales</summary><p>Analizar transformaciones económicas, demográficas y sociales, empleo, envejecimiento, dependencia y vulnerabilidad. Realizar estudios sociodemográficos de procesos políticos y electorales y construir escenarios de riesgos estructurales.</p></details>
+<details class="sector"><summary>Industria, logística y parques industriales</summary><p>Analizar estructuras productivas, disponibilidad y perfil de la fuerza laboral, localización de actividades industriales, corredores logísticos e implicancias sociales y territoriales de nuevas inversiones.</p></details>
+<details class="sector"><summary>Embajadas, consulados y asociaciones de colectividades</summary><p>Dimensionar y caracterizar comunidades migrantes, reconstruir su evolución, analizar su distribución territorial e integrar fuentes para orientar la planificación de servicios y recursos institucionales.</p></details>
+<details class="sector"><summary>Empresas tecnológicas y equipos de análisis de datos</summary><p>Complementar el desarrollo de plataformas, indicadores y modelos analíticos. Evaluar fuentes, variables, ponderaciones y supuestos metodológicos, y fortalecer la consistencia y validación de resultados.</p></details>
 </div>
 <div style="margin-top:28px">
 <h3>Conocimiento especializado, múltiples campos de aplicación</h3>
@@ -612,7 +625,7 @@ footer {
 <span class="etiqueta">MODALIDADES DE COLABORACIÓN</span>
 <h2>Diferentes formas de integrar nuestro conocimiento</h2>
 <p class="introduccion">Adaptamos nuestra modalidad de trabajo a las necesidades, capacidades y objetivos de cada organización.</p>
-<div class="grilla-3">
+<div class="grilla-2">
 <article class="tarjeta">
 <h3>Investigaciones a medida</h3>
 <p>Desarrollamos proyectos específicos para empresas e instituciones que necesitan comprender un problema, evaluar alternativas o fundamentar decisiones.</p>
@@ -625,6 +638,7 @@ footer {
 <h3>Cooperación institucional</h3>
 <p>Desarrollamos investigaciones en colaboración con cámaras, asociaciones, fundaciones y otras instituciones para abordar desafíos compartidos.</p>
 </article>
+<article class="tarjeta"><h3>Fortalecimiento metodológico</h3><p>Evaluamos y perfeccionamos investigaciones, indicadores, modelos y herramientas existentes para mejorar su consistencia, fundamentación científica y utilidad práctica.</p></article>
 </div>
 </div>
 </section>
