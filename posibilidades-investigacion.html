@@ -48,7 +48,16 @@ header .contenedor{max-width:1400px;gap:22px}nav{gap:16px}nav a{font-size:15px}.
 @media(max-width:760px){html{scroll-padding-top:12px}.investigacion-hero{padding:34px 0}.investigacion-hero h1{font-size:34px}.investigacion-hero .descripcion,.bloque-texto p{font-size:17px}.indice-links{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.indice-links a:last-child{grid-column:1/-1}.indice p{font-size:20px}.indice-links a{font-size:15px}.bloque-grid{grid-template-columns:1fr;gap:16px}.bloque-investigacion{padding:32px 0}.aporte{padding:14px 16px}.consulta-final{padding:38px 0}}
 
 .puente-practica{background:#f4f6f7;padding:36px 0;text-align:center;border-top:1px solid #dce3e8}.puente-practica h2{font-size:clamp(24px,3vw,30px);margin:0 0 12px;color:#112c43}.puente-practica p{max-width:760px;margin:0 auto 20px;color:#344b5d;font-size:18px}.puente-practica .boton{display:inline-flex;align-items:center;justify-content:center;border:1px solid #176887;color:#176887;background:transparent}.puente-practica .boton:hover{background:#e7f1f3}.puente-practica .boton:focus-visible{outline:2px solid #176887;outline-offset:4px}
-</style></head>
+</style>
+<style>
+.whatsapp-flotante{width:auto;height:auto;background:transparent;box-shadow:none;border-radius:0;gap:10px;display:flex;align-items:center;justify-content:flex-end;bottom:24px;right:24px}
+.whatsapp-flotante:hover{background:transparent}
+.whatsapp-flotante .wa-texto{background:#fff;color:#112c43;border:1px solid #dce3e8;border-radius:6px;padding:10px 15px;font-size:15px;font-weight:600;line-height:1.3;box-shadow:0 2px 8px #0001;white-space:nowrap}
+.whatsapp-flotante .wa-icono{width:56px;height:56px;background:#25D366;border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:0 3px 10px #0002;color:white}
+.whatsapp-flotante:hover .wa-icono{background:#20ba59}
+@media(max-width:760px){.whatsapp-flotante{bottom:14px;right:14px;gap:8px}.whatsapp-flotante .wa-icono{width:48px;height:48px}.whatsapp-flotante .wa-texto{display:block;font-size:14px;padding:8px 12px}.whatsapp-flotante svg{width:27px;height:27px}}
+</style>
+</head>
 <body>
 <!-- ENCABEZADO -->
 <header>
@@ -81,10 +90,10 @@ header .contenedor{max-width:1400px;gap:22px}nav{gap:16px}nav a{font-size:15px}.
   </div>
 </footer>
 <!-- BOTON FLOTANTE DE WHATSAPP -->
-<a aria-label="Contactar por WhatsApp" class="whatsapp-flotante" href="https://wa.me/5491168064971?text=Hola%2C%20quisiera%20recibir%20m%C3%A1s%20informaci%C3%B3n%20sobre%20Visi%C3%B3n%20Demogr%C3%A1fica." rel="noopener noreferrer" target="_blank" title="Contactar por WhatsApp">
+<a aria-label="Contactar por WhatsApp" class="whatsapp-flotante" href="https://wa.me/5491168064971?text=Hola%2C%20me%20gustar%C3%ADa%20conversar%20sobre%20las%20posibilidades%20de%20aplicar%20el%20conocimiento%20cient%C3%ADfico%20a%20mi%20actividad." rel="noopener noreferrer" target="_blank" title="Contactar por WhatsApp"><span class="wa-texto">Conversemos</span><span class="wa-icono">
 <svg aria-hidden="true" fill="currentColor" viewbox="0 0 24 24">
 <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.447-.52.149-.174.198-.298.298-.497.099-.198.05-.372-.025-.521-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.372-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.095 3.2 5.076 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347M12.05 21.785h-.004a9.87 9.87 0 0 1-5.031-1.377l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.883-9.885 9.883m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413"></path>
-</svg>
+</svg></span>
 </a>
 <!-- FIN BOTON FLOTANTE DE WHATSAPP -->
 </body>
